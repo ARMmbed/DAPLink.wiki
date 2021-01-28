@@ -2,6 +2,6 @@ Status of firmware built with gcc on the [`experimental_compilers`](/ARMmbed/DAP
 
 Firmware            |   Status     |   Date       | Confirmed by      | Notes
 --------------------|--------------|--------------|-------------------|--------------
-`stm32f103_if`      | working      | 27-Jan-2021  | [@smurphy_iii](https://twitter.com/smurphy_iii/status/1354614424888373252)
+`stm32f103_if`      | working      | 27-Jan-2021  | @mbrossard / [@smurphy_iii](https://twitter.com/smurphy_iii/status/1354614424888373252) |
 `lpc55s69_if`       | partial working | 28-Jan-2021 | @flit | UART not tested
-`lpc11u35_if`       | working      |   | @mbrossard |
+`lpc11u35_tiny_if`  | working      | 27-Jan-2021  | @mbrossard |
