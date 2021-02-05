@@ -9,3 +9,5 @@ HIC           | Firmware              | Status |   Date       | Confirmed by    
 `max32625`    | `max32625_if`         |   ❌   | 28-Jan-2021  | @mbrossard        | Does not enumerate
 `sam3u2c`     | `sam3u2c_if`          |   ❌   | 28-Jan-2021  | @mbrossard        | Does not enumerate
 `stm32f103xb` | `stm32f103xb_if`      |   ✅   | 27-Jan-2021  | @mbrossard / [@smurphy_iii](https://twitter.com/smurphy_iii/status/1354614424888373252) | Partial test, UART not tested
+
+The [[compilers-test-status]] page has more details.
