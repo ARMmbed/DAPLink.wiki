@@ -1,5 +1,9 @@
 Status of firmware built with gcc on the [`experimental_compilers`](/ARMmbed/DAPLink/tree/experimental_compilers) branch.
 
+The [[compilers-test-status]] page has more details.
+
+### Interface
+
 HIC           | Firmware              | Status |   Date       | Confirmed by      | Notes
 --------------|-----------------------|:------:|--------------|-------------------|--------------
 `k20dx`       | `k20dx_frdmk64f_if`   |   ✅   | 28-Jan-2021  | @mbrossard        | Partial test, UART working
@@ -10,4 +14,22 @@ HIC           | Firmware              | Status |   Date       | Confirmed by    
 `sam3u2c`     | `sam3u2c_if`          |   ❌   | 28-Jan-2021  | @mbrossard        | Does not enumerate
 `stm32f103xb` | `stm32f103xb_if`      |   ✅   | 27-Jan-2021  | @mbrossard / [@smurphy_iii](https://twitter.com/smurphy_iii/status/1354614424888373252) | Partial test, UART not tested
 
-The [[compilers-test-status]] page has more details.
+
+### Bootloader
+
+HIC           | Firmware                 | Status |   Date       | Confirmed by      | Notes
+--------------|--------------------------|:------:|--------------|-------------------|--------------
+`k20dx`       | `k20dx_bl_crc.bin`       |  ❔    |              |                   |              |
+`k26f`        | `k26f_bl_crc.bin`        |  ❔    |              |                   |              |
+`kl26z`       | `kl26z_bl_crc.bin`       |  ❔    |              |                   |              |
+`kl27z`       | `kl27z_bl_crc.bin`       |  ❔    |              |                   |              |
+`lpc4322`     | `lpc4322_bl_crc.bin`     |  ❔    |              |                   |              |
+`m48ssidae`   | `m48ssidae_bl_crc.bin`   |  ❔    |              |                   |              |
+`max32620`    | `max32620_bl_crc.bin`    |  ❔    |              |                   |              |
+`max32625`    | `max32625_bl_crc.bin`    |  ❔    |              |                   |              |
+`sam3u2c`     | `sam3u2c_bl_crc.bin`     |  ❔    |              |                   |              |
+`stm32f103xb` | `stm32f103xb_bl_crc.bin` |  ❔    |              |                   |              |
+
+
+
+
