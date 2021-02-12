@@ -6,7 +6,7 @@ The [[compilers-test-status]] page has more details.
 
 HIC           | Firmware                     | Status |   Date       | Confirmed by      | Notes
 --------------|------------------------------|:------:|--------------|-------------------|--------------
-`k20dx`       | `k20dx_frdmk64f_if`          |   ✅   | 28-Jan-2021  | @mbrossard        | Partial test, UART working
+`k20dx`       | `k20dx_frdmk64f_if`          |   🟧   | 2021-02-11   | @mbrossard        | HID OK, MSD KO, UART OK
 `k26f`        | `k26f_frdmk32w042_if`        |   ✅   | 28-Jan-2021  | @mbrossard        | Partial test, UART working
 `kl27z`       | `kl27z_microbit`             | 🟧 /✅  | 09-Feb-2021  | @gerargz         | HID, MSD and UART work after fix
 `lpc11u35`    | `lpc11u35_tiny_if`           |   ✅   | 27-Jan-2021  | @mbrossard        | Partial test, UART not tested
