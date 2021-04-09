@@ -47,6 +47,17 @@ You can download the latest build to test on currently supported targets:
 
 (**): MSD Flashing KO. Reset through UART KO.
 
+# `lpc4322`
+
+## `lpc4322_lpc55s69xpresso_if`
+
+|  Compiler  |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
+|:----------:|------------|------------|--------------|:------------:|--------------
+| `gcc_arm`  |   alpha2   | 2021/04/08 | @mathias-arm | ✅ / ✅ / ✅  |
+| `armclang` |   alpha2   | 2021/04/08 | @mathias-arm | ✅ / ❌ / ✅  |
+| `armcc`    |   alpha2   | 2021/04/08 | @mathias-arm | ✅ / ✅ / ✅  |
+
+
 # `max32625`
 
 ## `max32625_max32630fthr`
