@@ -22,8 +22,8 @@ You can download the latest build to test on currently supported targets:
 |  Compiler  |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
 |:----------:|------------|------------|--------------|:------------:|--------------
 | `gcc_arm`  |   alpha2   | 2021/04/08 | @mathias-arm | ✅ / ✅ / ✅  | MSD Flash not tested
-| `armclang` | [d5d9be77] | 2021/02/11 | @mathias-arm | ✅ / ❌ / ✅  | MSD KO
-| `armcc`    | [d5d9be77] | 2021/02/11 | @mathias-arm | ✅ / ✅ / ✅  | MSD Flash not tested
+| `armclang` |   alpha2   | 2021/04/08 | @mathias-arm | ✅ / ❌ / ✅  | MSD KO
+| `armcc`    |   alpha2   | 2021/04/08 | @mathias-arm | ✅ / ✅ / ✅  | MSD Flash not tested
 
 # `lpc11u35`
 
@@ -53,9 +53,9 @@ You can download the latest build to test on currently supported targets:
 
 |  Compiler  |  Version   |   Date     | Reporter     | HID | MSD | UART | Notes
 |:----------:|------------|------------|--------------|:---:|:---:|:----:|--------------
-| `gcc_arm`  | [f2b27a63] | 2021/01/31 | @mathias-arm |  ❌  | ❌  |  ❌  | 
-| `armclang` | [f2b27a63] | 2021/01/31 | @mathias-arm |  ❌  | ❌  |  ?  | Flashing failed "In application programming aborted due to an out of bounds address."
-| `armcc`    | [f2b27a63] | 2021/01/31 | @mathias-arm |  ✅  | ✅  |  ?  |
+| `gcc_arm`  |   alpha2   | 2021/04/08 | @mathias-arm |  ❌  | ❌  |  ❌  | 
+| `armclang` |   alpha2   | 2021/04/08 | @mathias-arm |  ❌  | ❌  |  ?  | Flashing failed "In application programming aborted due to an out of bounds address."
+| `armcc`    |   alpha2   | 2021/04/08 | @mathias-arm |  ✅  | ✅  |  ?  | MSD Flash not tested
 
 # `sam3u2c`
 
@@ -63,9 +63,9 @@ You can download the latest build to test on currently supported targets:
 
 |  Compiler  |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
 |:----------:|------------|------------|--------------|:------------:|--------------
-| `gcc_arm`  | [d5d9be77] | 2021/02/11 | @mathias-arm | ❌ / ❌ / ❌  |
-| `armclang` | [d5d9be77] | 2021/02/11 | @mathias-arm | ✅ / ❌ / 🟧  | MSD KO, Reset over UART KO
-| `armcc`    | [d5d9be77] | 2021/02/11 | @mathias-arm | ✅ / 🟧 / 🟧  | Flash MSD KO, Reset over UART KO
+| `gcc_arm`  |   alpha2   | 2021/04/08 | @mathias-arm | ❌ / ❌ / ❌  |
+| `armclang` |   alpha2   | 2021/04/08 | @mathias-arm | ✅ / ❌ / 🟧  | MSD KO, Reset over UART KO
+| `armcc`    |   alpha2   | 2021/04/08 | @mathias-arm | ✅ / 🟧 / 🟧  | Flash MSD KO, Reset over UART KO
 
 
 # Issues
