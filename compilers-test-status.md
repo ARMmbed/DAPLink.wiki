@@ -54,8 +54,10 @@ You can download the latest build to test on currently supported targets:
 |  Compiler  |  Version   |   Date     | Reporter     | HID | MSD | UART | Notes
 |:----------:|------------|------------|--------------|:---:|:---:|:----:|--------------
 | `gcc_arm`  |   alpha2   | 2021/04/08 | @mathias-arm |  ❌  | ❌  |  ❌  | 
-| `armclang` |   alpha2   | 2021/04/08 | @mathias-arm |  ❌  | ❌  |  ?  | Flashing failed "In application programming aborted due to an out of bounds address."
+| `armclang` |   alpha2   | 2021/04/08 | @mathias-arm |  ❌  | ❌  |  ?  | (*)
 | `armcc`    |   alpha2   | 2021/04/08 | @mathias-arm |  ✅  | ✅  |  ?  | MSD Flash not tested
+
+(*) Flashing failed "In application programming aborted due to an out of bounds address."
 
 # `sam3u2c`
 
