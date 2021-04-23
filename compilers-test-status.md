@@ -26,6 +26,19 @@ You can download the latest build to test on currently supported targets:
 | `armclang` |   alpha2   | 2021/04/08 | @mathias-arm | ✅ / ❌ / ✅  | MSD KO
 | `armcc`    |   alpha2   | 2021/04/08 | @mathias-arm | ✅ / ✅ / ✅  | MSD Flash not tested
 
+# `kl26z`
+
+## `kl26z_microbit`
+
+|  Compiler  |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
+|:----------:|------------|------------|--------------|:------------:|--------------
+| `gcc_arm`  |   alpha3   | 2021/04/22 | @mathias-arm | ✅ / 🟧 / ✅  | (*)
+| `armclang` |   alpha3   | 2021/04/22 | @mathias-arm | ❌ / ❌ / ❌  | (**)
+| `armcc`    |   alpha2   | 2021/04/08 | @mathias-arm | ✅ / ❌ / ✅  | MSD Flash fails
+
+(*): MSD fails with `.bin` file but works with `.hex` file.
+(**) Flashing failed "In application programming aborted due to an out of bounds address."
+
 # `lpc11u35`
 
 ## `lpc11u35_if`
@@ -45,7 +58,6 @@ You can download the latest build to test on currently supported targets:
 | `armcc`    |   alpha2   | 2021/04/08 | @mathias-arm | ✅ / 🟧 / 🟧  | (**)
 
 (*): MSD fails with `.bin` file but works with `.hex` file.
-
 (**): MSD Flashing KO. Reset through UART KO.
 
 # `lpc4322`
@@ -65,8 +77,8 @@ You can download the latest build to test on currently supported targets:
 
 |  Compiler  |  Version   |   Date     | Reporter     | HID | MSD | UART | Notes
 |:----------:|------------|------------|--------------|:---:|:---:|:----:|--------------
-| `gcc_arm`  |   alpha2   | 2021/04/08 | @mathias-arm |  ❌  | ❌  |  ❌  | 
-| `armclang` |   alpha2   | 2021/04/08 | @mathias-arm |  ❌  | ❌  |  ?  | (*)
+| `gcc_arm`  |   alpha2   | 2021/04/08 | @mathias-arm |  ❌  | ❌  |  ❌  |
+| `armclang` |   alpha2   | 2021/04/08 | @mathias-arm |  ❌  | ❌  |  ❌  | (*)
 | `armcc`    |   alpha2   | 2021/04/08 | @mathias-arm |  ✅  | ✅  |  ?  | MSD Flash not tested
 
 (*) Flashing failed "In application programming aborted due to an out of bounds address."
