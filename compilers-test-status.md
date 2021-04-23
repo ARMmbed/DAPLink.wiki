@@ -36,8 +36,8 @@ You can download the latest build to test on currently supported targets:
 | `armclang` |   alpha3   | 2021/04/22 | @mathias-arm | ❌ / ❌ / ❌  | (**)
 | `armcc`    |   alpha2   | 2021/04/08 | @mathias-arm | ✅ / ❌ / ✅  | MSD Flash fails
 
-(*): MSD fails with `.bin` file but works with `.hex` file.
-(**) Flashing failed "In application programming aborted due to an out of bounds address."
+- (*): MSD fails with `.bin` file but works with `.hex` file.
+- (**) Flashing failed "In application programming aborted due to an out of bounds address."
 
 # `lpc11u35`
 
@@ -57,9 +57,9 @@ You can download the latest build to test on currently supported targets:
 | `armclang` |   alpha3   | 2021/04/22 | @mathias-arm | ✅ / ❌ / 🟧  | (**)
 | `armcc`    |   alpha3   | 2021/04/22 | @mathias-arm | ✅ / 🟧 / 🟧  | (***)
 
-(*): MSD fails with `.bin` file but works with `.hex` file.
-(**): MSD KO. Reset through UART KO.
-(***): MSD Flashing KO. Reset through UART KO.
+- (*): MSD fails with `.bin` file but works with `.hex` file.
+- (**): MSD KO. Reset through UART KO.
+- (***): MSD Flashing KO. Reset through UART KO.
 
 # `lpc55s69`
 
@@ -79,7 +79,6 @@ You can download the latest build to test on currently supported targets:
 | `armclang` |   alpha2   | 2021/04/08 | @mathias-arm | ✅ / ❌ / ✅  |
 | `armcc`    |   alpha2   | 2021/04/08 | @mathias-arm | ✅ / ✅ / ✅  |
 
-
 # `max32625`
 
 ## `max32625_max32630fthr`
@@ -90,7 +89,7 @@ You can download the latest build to test on currently supported targets:
 | `armclang` |   alpha2   | 2021/04/08 | @mathias-arm |  ❌  | ❌  |  ❌  | (*)
 | `armcc`    |   alpha2   | 2021/04/08 | @mathias-arm |  ✅  | ✅  |  ?  | MSD Flash not tested
 
-(*) Flashing failed "In application programming aborted due to an out of bounds address."
+- (*) Flashing failed "In application programming aborted due to an out of bounds address."
 
 # `sam3u2c`
 
