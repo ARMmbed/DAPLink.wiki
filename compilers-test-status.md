@@ -12,9 +12,9 @@ You can download the latest build to test on currently supported targets:
 
 |  Compiler  |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
 |:----------:|------------|------------|--------------|:------------:|--------------
-| `gcc_arm`  |   alpha2   | 2021/04/08 | @mathias-arm | ✅ / ✅ / ✅  | 
-| `armclang` |   alpha2   | 2021/04/08 | @mathias-arm | ❌ / ❌ / ❌  | `An error has occurred`
-| `armcc`    |   alpha2   | 2021/04/08 | @mathias-arm | ✅ / ✅ / ✅  |
+| `gcc_arm`  |   alpha3   | 2021/04/22 | @mathias-arm | ✅ / ✅ / ✅  | 
+| `armclang` |   alpha3   | 2021/04/22 | @mathias-arm | ❌ / ❌ / ❌  | `An error has occurred`
+| `armcc`    |   alpha2   | 2021/04/08 | @mathias-arm | ✅ / ❌ / ✅  | `Failed to reset/halt the target MCU`
 
 # `k26f`
 
@@ -98,9 +98,9 @@ You can download the latest build to test on currently supported targets:
 
 |  Compiler  |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
 |:----------:|------------|------------|--------------|:------------:|--------------
-| `gcc_arm`  |   alpha2   | 2021/04/08 | @mathias-arm | ❌ / ❌ / ❌  |
-| `armclang` |   alpha2   | 2021/04/08 | @mathias-arm | ✅ / ❌ / 🟧  | MSD KO, Reset over UART KO
-| `armcc`    |   alpha2   | 2021/04/08 | @mathias-arm | ✅ / 🟧 / 🟧  | Flash MSD KO, Reset over UART KO
+| `gcc_arm`  |   alpha3   | 2021/04/22 | @mathias-arm | ❌ / ❌ / ❌  |
+| `armclang` |   alpha3   | 2021/04/22 | @mathias-arm | ✅ / ❌ / 🟧  | MSD KO, Reset over UART KO
+| `armcc`    |   alpha3   | 2021/04/22 | @mathias-arm | ✅ / 🟧 / 🟧  | Flash MSD KO, Reset over UART KO
 
 
 # Issues
