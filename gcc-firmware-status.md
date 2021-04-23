@@ -26,6 +26,7 @@ HIC           | Firmware                 | Status |   Date       | Confirmed by 
 `kl26z`       | `kl26z_bl_crc.bin`       |  ❔    |              |                   |              |
 `kl27z`       | `kl27z_bl_crc.bin`       |  ❔    |              |                   |              |
 `lpc4322`     | `lpc4322_bl_crc.bin`     |  ✅    | 2021-02-09   | @mbrossard        |              |
+`lpc55s69`    | `lpc55s69_bl_crc.bin`    |  ✅    | 2021-04-22   | @mathias-arm      |              |
 `m48ssidae`   | `m48ssidae_bl_crc.bin`   |  ❔    |              |                   |              |
 `max32620`    | `max32620_bl_crc.bin`    |  ❔    |              |                   |              |
 `max32625`    | `max32625_bl_crc.bin`    |  ❔    |              |                   |              |
