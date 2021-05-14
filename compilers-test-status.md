@@ -39,6 +39,18 @@ You can download the latest build to test on currently supported targets:
 - (*): MSD fails with `.bin` file but works with `.hex` file.
 - (**) Flashing failed "In application programming aborted due to an out of bounds address."
 
+# `kl27z`
+
+## `kl27z_microbit`
+
+|  Compiler  |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
+|:----------:|------------|------------|--------------|:------------:|--------------
+| `gcc_arm`  |   alpha3   | 2021/05/06 | @mathias-arm | ✅ / ✅ / ✅  |
+| `armclang` |   alpha3   | 2021/05/06 | @mathias-arm | ❌ / ❌ / ❌  | (*)
+| `armcc`    |   alpha3   | 2021/05/06 | @mathias-arm | ✅ / ❌ / ✅  | MSD Flash fails
+
+- (**) Flashing failed "In application programming aborted due to an out of bounds address."
+
 # `lpc11u35`
 
 ## `lpc11u35_if`
