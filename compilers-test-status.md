@@ -46,9 +46,9 @@ You can download the latest build to test on currently supported targets:
 
 |  Compiler  |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
 |:----------:|------------|------------|--------------|:------------:|--------------
-| `gcc_arm`  |   alpha3   | 2021/05/06 | @mathias-arm | ✅ / ✅ / ✅  |
-| `armclang` |   alpha3   | 2021/05/06 | @mathias-arm | ❌ / ❌ / ❌  | (*)
-| `armcc`    |   alpha3   | 2021/05/06 | @mathias-arm | ✅ / ❌ / ✅  | MSD Flash fails
+| `gcc_arm`  |   alpha4   | 2021/05/19 | @mathias-arm | ✅ / ✅ / ✅  |
+| `armclang` |   alpha4   | 2021/05/19 | @mathias-arm | ❌ / ❌ / ❌  | (*)
+| `armcc`    |   alpha4   | 2021/05/19 | @mathias-arm | ✅ / ❌ / ✅  | MSD Flash fails
 
 - (**) Flashing failed "In application programming aborted due to an out of bounds address."
 
@@ -88,9 +88,9 @@ You can download the latest build to test on currently supported targets:
 
 |  Compiler  |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
 |:----------:|------------|------------|--------------|:------------:|--------------
-| `gcc_arm`  |   alpha2   | 2021/04/08 | @mathias-arm | ✅ / ✅ / ✅  |
-| `armclang` |   alpha2   | 2021/04/08 | @mathias-arm | ✅ / ❌ / ✅  |
-| `armcc`    |   alpha2   | 2021/04/08 | @mathias-arm | ✅ / ✅ / ✅  |
+| `gcc_arm`  |   alpha4   | 2021/05/19 | @mathias-arm | ✅ / ✅ / ✅  |
+| `armclang` |   alpha4   | 2021/05/19 | @mathias-arm | ✅ / ❌ / ✅  |
+| `armcc`    |   alpha4   | 2021/05/19 | @mathias-arm | ✅ / ✅ / ✅  |
 
 # `max32625`
 
