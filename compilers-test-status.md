@@ -16,7 +16,7 @@ You can download the latest build to test on currently supported targets:
 |  Compiler    |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
 |:------------:|------------|------------|--------------|:------------:|--------------
 | `gcc_arm` 9  |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / ✅ / ✅  | 
-| `gcc_arm` 10 |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / ✅ / ✅  | 
+| `gcc_arm` 10 |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / ✅ / ✅  | [See known issue](#gcc-10-failure)
 | `armclang`   |   alpha5   | 2021/06/01 | @mathias-arm | ❌ / ❌ / ❌  | `An error has occurred`
 | `armcc`      |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / ✅ / ✅  |
 
@@ -111,11 +111,12 @@ You can download the latest build to test on currently supported targets:
 
 ## `sam3u2c_mkit_dk_dongle_nrf5x`
 
-|  Compiler  |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
-|:----------:|------------|------------|--------------|:------------:|--------------
-| `gcc_arm`  |   alpha4   | 2021/05/19 | @mathias-arm | ❌ / ❌ / ❌  |
-| `armclang` |   alpha4   | 2021/05/19 | @mathias-arm | ✅ / ❌ / 🟧  | MSD KO, Reset over UART KO
-| `armcc`    |   alpha4   | 2021/05/19 | @mathias-arm | ✅ / 🟧 / 🟧  | Flash MSD KO, Reset over UART KO
+|  Compiler    |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
+|:------------:|------------|------------|--------------|:------------:|--------------
+| `gcc_arm` 9  |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / 🟧 / 🟧  | Flash MSD KO, Reset over UART KO
+| `gcc_arm` 10 |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / 🟧 / 🟧  | Flash MSD KO, Reset over UART KO
+| `armclang`   |   alpha4   | 2021/05/19 | @mathias-arm | ✅ / ❌ / 🟧  | MSD KO, Reset over UART KO
+| `armcc`      |   alpha4   | 2021/05/19 | @mathias-arm | ✅ / 🟧 / 🟧  | Flash MSD KO, Reset over UART KO
 
 
 # Issues
