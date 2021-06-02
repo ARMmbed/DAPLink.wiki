@@ -34,11 +34,12 @@ You can download the latest build to test on currently supported targets:
 
 ## `kl26z_microbit`
 
-|  Compiler  |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
-|:----------:|------------|------------|--------------|:------------:|--------------
-| `gcc_arm`  |   alpha4   | 2021/05/19 | @mathias-arm | ✅ / 🟧 / ✅  | (*)
-| `armclang` |   alpha3   | 2021/05/19 | @mathias-arm | ❌ / ❌ / ❌  | (**)
-| `armcc`    |   alpha4   | 2021/05/19 | @mathias-arm | ✅ / ❌ / 🟧  | MSD Flash fails, Reset over UART KO
+|  Compiler    |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
+|:------------:|------------|------------|--------------|:------------:|--------------
+| `gcc_arm` 9  |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / 🟧 / ✅  | (*)
+| `gcc_arm` 10 |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / 🟧 / ✅  | (*)
+| `armclang`   |   alpha5   | 2021/06/01 | @mathias-arm | ❌ / ❌ / ❌  | (**)
+| `armcc`      |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / ❌ / 🟧  | MSD Flash fails, Reset over UART KO
 
 - (*): MSD fails with `.bin` file but works with `.hex` file.
 - (**) Flashing failed "In application programming aborted due to an out of bounds address."
@@ -47,11 +48,12 @@ You can download the latest build to test on currently supported targets:
 
 ## `kl27z_microbit`
 
-|  Compiler  |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
-|:----------:|------------|------------|--------------|:------------:|--------------
-| `gcc_arm`  |   alpha4   | 2021/05/19 | @mathias-arm | ✅ / ✅ / ✅  |
-| `armclang` |   alpha4   | 2021/05/19 | @mathias-arm | ❌ / ❌ / ❌  | (*)
-| `armcc`    |   alpha4   | 2021/05/19 | @mathias-arm | ✅ / ❌ / ✅  | MSD Flash fails
+|  Compiler    |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
+|:------------:|------------|------------|--------------|:------------:|--------------
+| `gcc_arm` 9  |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / ✅ / ✅  |
+| `gcc_arm` 10 |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / ✅ / ✅  |
+| `armclang`   |   alpha5   | 2021/06/01 | @mathias-arm | ❌ / ❌ / ❌  | (*)
+| `armcc`      |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / ❌ / ✅  | MSD Flash fails
 
 - (**) Flashing failed "In application programming aborted due to an out of bounds address."
 
@@ -89,21 +91,23 @@ You can download the latest build to test on currently supported targets:
 
 ## `lpc4322_lpc55s69xpresso_if`
 
-|  Compiler  |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
-|:----------:|------------|------------|--------------|:------------:|--------------
-| `gcc_arm`  |   alpha4   | 2021/05/19 | @mathias-arm | ✅ / ✅ / ✅  |
-| `armclang` |   alpha4   | 2021/05/19 | @mathias-arm | ✅ / ❌ / ✅  |
-| `armcc`    |   alpha4   | 2021/05/19 | @mathias-arm | ✅ / ✅ / ✅  |
+|  Compiler    |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
+|:------------:|------------|------------|--------------|:------------:|--------------
+| `gcc_arm` 9  |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / ✅ / ✅  |
+| `gcc_arm` 10 |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / ✅ / ✅  |
+| `armclang`   |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / ❌ / ✅  |
+| `armcc`      |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / ✅ / ✅  |
 
 # `max32625`
 
 ## `max32625_max32630fthr`
 
-|  Compiler  |  Version   |   Date     | Reporter     | HID | MSD | UART | Notes
-|:----------:|------------|------------|--------------|:---:|:---:|:----:|--------------
-| `gcc_arm`  |   alpha4   | 2021/05/19 | @mathias-arm |  ✅  | ✅  |  ?  | MSD Flash not tested
-| `armclang` |   alpha4   | 2021/05/19 | @mathias-arm |  ❌  | ❌  |  ❌  | (*)
-| `armcc`    |   alpha4   | 2021/05/19 | @mathias-arm |  ✅  | ✅  |  ?  | MSD Flash not tested
+|  Compiler    |  Version   |   Date     | Reporter     | HID | MSD | UART | Notes
+|:------------:|------------|------------|--------------|:---:|:---:|:----:|--------------
+| `gcc_arm` 9  |   alpha5   | 2021/06/01 | @mathias-arm |  ✅  | ✅  |  ✅  |
+| `gcc_arm` 10 |   alpha5   | 2021/06/01 | @mathias-arm |  ✅  | ✅  |  ✅  |
+| `armclang`   |   alpha4   | 2021/05/19 | @mathias-arm |  ❌  | ❌  |  ❌  | (*)
+| `armcc`      |   alpha5   | 2021/06/01 | @mathias-arm |  ✅  | ✅  |  ❌  |
 
 - (*) Flashing failed "In application programming aborted due to an out of bounds address."
 
