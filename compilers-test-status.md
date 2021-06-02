@@ -13,11 +13,12 @@ You can download the latest build to test on currently supported targets:
 
 ## `k20dx_frdmk64f_if`
 
-|  Compiler  |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
-|:----------:|------------|------------|--------------|:------------:|--------------
-| `gcc_arm`  |   alpha4   | 2021/05/19 | @mathias-arm | ✅ / ✅ / ✅  | 
-| `armclang` |   alpha4   | 2021/05/19 | @mathias-arm | ❌ / ❌ / ❌  | `An error has occurred`
-| `armcc`    |   alpha4   | 2021/05/19 | @mathias-arm | ✅ / ✅ / ✅  |
+|  Compiler    |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
+|:------------:|------------|------------|--------------|:------------:|--------------
+| `gcc_arm` 9  |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / ✅ / ✅  | 
+| `gcc_arm` 10 |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / ✅ / ✅  | 
+| `armclang`   |   alpha5   | 2021/06/01 | @mathias-arm | ❌ / ❌ / ❌  | `An error has occurred`
+| `armcc`      |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / ✅ / ✅  |
 
 # `k26f`
 
