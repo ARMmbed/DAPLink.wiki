@@ -69,11 +69,12 @@ You can download the latest build to test on currently supported targets:
 
 ## `lpc11u35_archble_if`
 
-|  Compiler  |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
-|:----------:|------------|------------|--------------|:------------:|--------------
-| `gcc_arm`  |   alpha3   | 2021/04/22 | @mathias-arm | ✅ / 🟧 / ✅  | (*)
-| `armclang` |   alpha3   | 2021/04/22 | @mathias-arm | ✅ / ❌ / 🟧  | (**)
-| `armcc`    |   alpha3   | 2021/04/22 | @mathias-arm | ✅ / 🟧 / 🟧  | (***)
+|  Compiler    |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
+|:------------:|------------|------------|--------------|:------------:|--------------
+| `gcc_arm` 9  |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / 🟧 / ✅  | (*)
+| `gcc_arm` 10 |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / 🟧 / ✅  | (*)
+| `armclang`   |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / ❌ / 🟧  | (**)
+| `armcc`      |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / 🟧 / 🟧  | (***)
 
 - (*): MSD fails with `.bin` file but works with `.hex` file.
 - (**): MSD KO. Reset through UART KO.
