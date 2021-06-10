@@ -1,4 +1,4 @@
-Status of firmware built with gcc on the [`experimental_compilers`](/ARMmbed/DAPLink/tree/experimental_compilers) branch.
+Status of firmware built with gcc on the [`develop`](/ARMmbed/DAPLink/tree/develop) branch.
 
 The [[compilers-test-status]] page has more details.
 
