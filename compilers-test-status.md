@@ -47,11 +47,10 @@ In the `.zip` files the binaries built with the following compiler versions:
 |:------------:|------------|------------|--------------|:------------:|--------------
 | `gcc_arm` 9  |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / 🟧 / ✅  | (*)
 | `gcc_arm` 10 |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / 🟧 / ✅  | (*)
-| `armclang`   |   alpha5   | 2021/06/01 | @mathias-arm | ❌ / ❌ / ❌  | (**)
+| `armclang`   |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / ❌ / 🟧  | MSD KO, Reset over UART KO
 | `armcc`      |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / ❌ / 🟧  | MSD Flash fails, Reset over UART KO
 
 - (*): MSD fails with `.bin` file but works with `.hex` file.
-- (**) Flashing failed "In application programming aborted due to an out of bounds address."
 
 # `kl27z`
 
@@ -130,15 +129,3 @@ In the `.zip` files the binaries built with the following compiler versions:
 | `armclang`   |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / ❌ / 🟧  | MSD KO, Reset over UART KO
 | `armcc`      |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / 🟧 / 🟧  | Flash MSD KO, Reset over UART KO
 
-
-# Issues
-
-## GCC 10 failure
-
-At least on `k20dx_frdmk64f_if` and `k26f_frdmk32w042`, `DAPLINK` volume appears with working `DETAIL.TXT` and `ASSERT.TXT` with content:
-```
-Assert
-File: ../../../source/hic_hal/freescale/iap/fsl_flash.c
-Line: 2076
-Source: Application
-```
