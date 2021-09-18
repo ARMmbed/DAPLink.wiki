@@ -20,14 +20,14 @@ In the `.zip` files the binaries built with the following compiler versions:
 
 # `k20dx`
 
-## `k20dx_frdmk64f_if`
+## `k20dx_frdmk66f_if`
 
 |  Compiler    |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
 |:------------:|------------|------------|--------------|:------------:|--------------
-| `gcc_arm` 9  |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / ✅ / ✅  | 
-| `gcc_arm` 10 |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / ✅ / ✅  | [See known issue](#gcc-10-failure)
-| `armclang`   |   alpha5   | 2021/06/01 | @mathias-arm | ❌ / ❌ / ❌  | `An error has occurred`
-| `armcc`      |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / ✅ / ✅  |
+| `gcc_arm` 9  |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  | 
+| `gcc_arm` 10 |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
+| `armclang`   |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / ❌ / ✅  |
+| `armcc`      |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
 
 # `k26f`
 
@@ -59,12 +59,10 @@ In the `.zip` files the binaries built with the following compiler versions:
 
 |  Compiler    |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
 |:------------:|------------|------------|--------------|:------------:|--------------
-| `gcc_arm` 9  |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / ✅ / ✅  |
-| `gcc_arm` 10 |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / ✅ / ✅  |
-| `armclang`   |   alpha5   | 2021/06/01 | @mathias-arm | ❌ / ❌ / ❌  | (*)
-| `armcc`      |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / ❌ / ✅  | MSD Flash fails
-
-- (**) Flashing failed "In application programming aborted due to an out of bounds address."
+| `gcc_arm` 9  |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
+| `gcc_arm` 10 |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
+| `armclang`   |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / ❌ / 🟧  | MSD KO, Reset over UART KO
+| `armcc`      |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / ❌ / 🟧  | MSD Flash fails, Reset over UART KO
 
 # `lpc11u35`
 
@@ -103,10 +101,10 @@ In the `.zip` files the binaries built with the following compiler versions:
 
 |  Compiler    |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
 |:------------:|------------|------------|--------------|:------------:|--------------
-| `gcc_arm` 9  |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / ✅ / ✅  |
-| `gcc_arm` 10 |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / ✅ / ✅  |
-| `armclang`   |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / ❌ / ✅  |
-| `armcc`      |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / ✅ / ✅  |
+| `gcc_arm` 9  |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
+| `gcc_arm` 10 |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
+| `armclang`   |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / ❌ / ✅  |
+| `armcc`      |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
 
 # `max32625`
 
@@ -127,10 +125,10 @@ In the `.zip` files the binaries built with the following compiler versions:
 
 |  Compiler    |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
 |:------------:|------------|------------|--------------|:------------:|--------------
-| `gcc_arm` 9  |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / 🟧 / 🟧  | Flash MSD KO, Reset over UART KO
-| `gcc_arm` 10 |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / 🟧 / 🟧  | Flash MSD KO, Reset over UART KO
-| `armclang`   |   alpha4   | 2021/05/19 | @mathias-arm | ✅ / ❌ / 🟧  | MSD KO, Reset over UART KO
-| `armcc`      |   alpha4   | 2021/05/19 | @mathias-arm | ✅ / 🟧 / 🟧  | Flash MSD KO, Reset over UART KO
+| `gcc_arm` 9  |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
+| `gcc_arm` 10 |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
+| `armclang`   |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / ❌ / 🟧  | MSD KO, Reset over UART KO
+| `armcc`      |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / 🟧 / 🟧  | Flash MSD KO, Reset over UART KO
 
 
 # Issues
