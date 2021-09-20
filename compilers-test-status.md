@@ -23,18 +23,18 @@ In the `.zip` files the binaries built with the following compiler versions:
 
 # `k20dx`
 
-## `k20dx_frdmk66f_if`
+Tested with `k20dx_frdmk66f_if`
 
 |  Compiler    |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
 |:------------:|------------|------------|--------------|:------------:|--------------
 | `gcc_arm` 9  |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / ✅ / ✅  | 
 | `gcc_arm` 10 |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / ✅ / ✅  |
-| `armclang`   |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / ❌ / ✅  | MSD KO, Reset over UART KO
+| `armclang`   |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / ❌ / 🟧  | MSD KO, Reset over UART KO
 | `armcc`      |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / ✅ / ✅  |
 
 # `kl26z`
 
-## `kl26z_microbit`
+Tested with `kl26z_microbit_if`
 
 |  Compiler    |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
 |:------------:|------------|------------|--------------|:------------:|--------------
@@ -45,7 +45,7 @@ In the `.zip` files the binaries built with the following compiler versions:
 
 # `kl27z`
 
-## `kl27z_microbit`
+Tested with `kl27z_microbit_if`
 
 |  Compiler    |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
 |:------------:|------------|------------|--------------|:------------:|--------------
@@ -56,7 +56,7 @@ In the `.zip` files the binaries built with the following compiler versions:
 
 # `lpc11u35`
 
-## `lpc11u35_if`
+Tested with `lpc11u35_if`
 
 |  Compiler  |  Version   |   Date     | Reporter     | HID/UART | Notes
 |:----------:|------------|------------|--------------|:--------:|--------------
@@ -64,7 +64,7 @@ In the `.zip` files the binaries built with the following compiler versions:
 | `armclang` |   alpha3   | 2021/04/22 | @mathias-arm |  ✅  / ?  |
 | `armcc`    |   alpha3   | 2021/04/22 | @mathias-arm |  ✅  / ?  |
 
-## `lpc11u35_lpc4088qsb_if`
+Tested with `lpc11u35_lpc4088qsb_if`
 
 |  Compiler    |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
 |:------------:|------------|------------|--------------|:------------:|--------------
@@ -75,7 +75,7 @@ In the `.zip` files the binaries built with the following compiler versions:
 
 # `lpc55s69`
 
-## `lpc55s69_if`
+Tested with `lpc55s69_if`
 
 |  Compiler  |  Version   |   Date     | Reporter     | HID/UART | Notes
 |:----------:|------------|------------|--------------|:--------:|--------------
@@ -83,7 +83,7 @@ In the `.zip` files the binaries built with the following compiler versions:
 
 # `lpc4322`
 
-## `lpc4322_lpc55s69xpresso_if`
+Tested with `lpc4322_lpc55s69xpresso_if`
 
 |  Compiler    |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
 |:------------:|------------|------------|--------------|:------------:|--------------
@@ -94,18 +94,18 @@ In the `.zip` files the binaries built with the following compiler versions:
 
 # `max32625`
 
-## `max32625_max32630fthr`
+Tested with `max32625_max32630fthr_if`
 
-|  Compiler    |  Version   |   Date     | Reporter     | HID | MSD | UART | Notes
-|:------------:|------------|------------|--------------|:---:|:---:|:----:|--------------
-| `gcc_arm` 9  |   alpha8   | 2021/09/17 | @mathias-arm |  ✅  | ✅  |  ✅  |
-| `gcc_arm` 10 |   alpha8   | 2021/09/17 | @mathias-arm |  ✅  | ✅  |  ✅  |
-| `armclang`   |   alpha8   | 2021/09/17 | @mathias-arm |  ✅  | ❌  |  ❌  | MSD KO, UART Corrupted
-| `armcc`      |   alpha8   | 2021/09/17 | @mathias-arm |  ✅  | ✅  |  ❌  | UART KO
+|  Compiler    |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
+|:------------:|------------|------------|--------------|:------------:|--------------
+| `gcc_arm` 9  |   alpha8   | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
+| `gcc_arm` 10 |   alpha8   | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
+| `armclang`   |   alpha8   | 2021/09/17 | @mathias-arm | ✅ / ❌ / ❌  | MSD KO, UART Corrupted
+| `armcc`      |   alpha8   | 2021/09/17 | @mathias-arm | ✅ / ✅ / ❌  | UART KO
 
 # `sam3u2c`
 
-## `sam3u2c_mkit_dk_dongle_nrf5x`
+Tested with `sam3u2c_mkit_dk_dongle_nrf5x`
 
 |  Compiler    |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
 |:------------:|------------|------------|--------------|:------------:|--------------
@@ -116,7 +116,7 @@ In the `.zip` files the binaries built with the following compiler versions:
 
 # `stm32f103cb`
 
-## `stm32f103cb_if`
+Tested with `stm32f103cb_if`
 
 |   Compiler   |  Version   |   Date     | Reporter     | HID/UART | Notes
 |:------------:|------------|------------|--------------|:--------:|--------------
