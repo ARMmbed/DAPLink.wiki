@@ -2,6 +2,7 @@
 
 You can download the latest build to test on currently supported targets:
 
+- alpha7 [fb4b2292] (2021-09-19): [firmware-0256-fb4b2292.zip](https://gist.github.com/mathias-arm/1dee34aef676b2c763defeee3e05c414/raw/8962d23f54afda965032dd39b2ed930adcae87c5/firmware-0256-fb4b2292.zip) / [bootloaders-0256-fb4b2292.zip](https://gist.github.com/mathias-arm/1dee34aef676b2c763defeee3e05c414/raw/8962d23f54afda965032dd39b2ed930adcae87c5/bootloaders-0256-fb4b2292.zip)
 - alpha7 [fd42dbdd] (2021-08-11): [firmware-0256-fd42dbdd.zip](https://gist.github.com/mathias-arm/77b5dcd06401c30684159c331104f5a1/raw/300425354dcaae6f388610ed1a815caa35b1b082/firmware-0256-fd42dbdd.zip) / [bootloaders-0256-fd42dbdd.zip](https://gist.github.com/mathias-arm/77b5dcd06401c30684159c331104f5a1/raw/300425354dcaae6f388610ed1a815caa35b1b082/bootloaders-0256-fd42dbdd.zip)
 - alpha6 [04cfdbea] (2021-08-11): [firmware-0256-04cfdbea.zip](https://gist.github.com/mathias-arm/8970bc27d52b446748b1fefdde1e2b1e/raw/0e474c7a0895a9714a2d4137da767d082c483f78/firmware-0256-04cfdbea.zip) / [bootloaders-0256-04cfdbea.zip](https://gist.github.com/mathias-arm/8970bc27d52b446748b1fefdde1e2b1e/raw/0e474c7a0895a9714a2d4137da767d082c483f78/bootloaders-0256-04cfdbea.zip)
 - alpha5 [5245f1a6] (2021-06-01): [firmware-0256-5245f1a6.zip](https://gist.github.com/mathias-arm/19f1459280adbbc39d0973aff75b4581/raw/0069f1a89cef2f36478bb417fb6737855796d6e5/firmware-0256-5245f1a6.zip) / [bootloaders-0256-5245f1a6.zip](https://gist.github.com/mathias-arm/19f1459280adbbc39d0973aff75b4581/raw/0069f1a89cef2f36478bb417fb6737855796d6e5/bootloaders-0256-5245f1a6.zip)
@@ -15,7 +16,9 @@ In the `.zip` files the binaries built with the following compiler versions:
 
 - `armcc`: ARM Compiler 5.06 update 6 (build 750)
 - `armclang`: ARM Compiler 6.14.1
-- `gcc10`: gcc version 10.2.1 20201103 (release) (GNU Arm Embedded Toolchain 10-2020-q4-major)
+- `gcc10`:
+   - alpha8 and later: gcc version 10.3.1 20210621 (release) (GNU Arm Embedded Toolchain 10.3-2021.07)
+   - alpha7 and earlier: gcc version 10.2.1 20201103 (release) (GNU Arm Embedded Toolchain 10-2020-q4-major)
 - `gcc` / `gcc9`: gcc version 9.3.1 20200408 (release) (GNU Arm Embedded Toolchain 9-2020-q2-update)
 
 # `k20dx`
@@ -24,20 +27,10 @@ In the `.zip` files the binaries built with the following compiler versions:
 
 |  Compiler    |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
 |:------------:|------------|------------|--------------|:------------:|--------------
-| `gcc_arm` 9  |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  | 
-| `gcc_arm` 10 |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
-| `armclang`   |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / ❌ / ✅  |
-| `armcc`      |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
-
-# `k26f`
-
-## `k26f_frdmk32w042`
-
-|  Compiler  |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
-|:----------:|------------|------------|--------------|:------------:|--------------
-| `gcc_arm`  |   alpha2   | 2021/04/08 | @mathias-arm | ✅ / ✅ / ✅  | MSD Flash not tested
-| `armclang` |   alpha2   | 2021/04/08 | @mathias-arm | ✅ / ❌ / ✅  | MSD KO
-| `armcc`    |   alpha2   | 2021/04/08 | @mathias-arm | ✅ / ✅ / ✅  | MSD Flash not tested
+| `gcc_arm` 9  |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / ✅ / ✅  | 
+| `gcc_arm` 10 |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / ✅ / ✅  |
+| `armclang`   |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / ❌ / ✅  | MSD KO, Reset over UART KO
+| `armcc`      |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / ✅ / ✅  |
 
 # `kl26z`
 
@@ -45,12 +38,10 @@ In the `.zip` files the binaries built with the following compiler versions:
 
 |  Compiler    |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
 |:------------:|------------|------------|--------------|:------------:|--------------
-| `gcc_arm` 9  |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / 🟧 / ✅  | (*)
-| `gcc_arm` 10 |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / 🟧 / ✅  | (*)
-| `armclang`   |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / ❌ / 🟧  | MSD KO, Reset over UART KO
-| `armcc`      |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / ❌ / 🟧  | MSD Flash fails, Reset over UART KO
-
-- (*): MSD fails with `.bin` file but works with `.hex` file.
+| `gcc_arm` 9  |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / 🟧 / ✅  | MSD Flash fails
+| `gcc_arm` 10 |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / 🟧 / ✅  | MSD Flash fails
+| `armclang`   |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / ❌ / 🟧  | MSD KO, Reset over UART KO
+| `armcc`      |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / 🟧 / ✅  | MSD Flash fails
 
 # `kl27z`
 
@@ -58,10 +49,10 @@ In the `.zip` files the binaries built with the following compiler versions:
 
 |  Compiler    |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
 |:------------:|------------|------------|--------------|:------------:|--------------
-| `gcc_arm` 9  |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
-| `gcc_arm` 10 |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
-| `armclang`   |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / ❌ / 🟧  | MSD KO, Reset over UART KO
-| `armcc`      |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / ❌ / 🟧  | MSD Flash fails, Reset over UART KO
+| `gcc_arm` 9  |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / ✅ / ✅  |
+| `gcc_arm` 10 |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / ✅ / ✅  |
+| `armclang`   |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / ❌ / 🟧  | MSD KO, Reset over UART KO
+| `armcc`      |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / ✅ / ✅  |
 
 # `lpc11u35`
 
@@ -73,18 +64,14 @@ In the `.zip` files the binaries built with the following compiler versions:
 | `armclang` |   alpha3   | 2021/04/22 | @mathias-arm |  ✅  / ?  |
 | `armcc`    |   alpha3   | 2021/04/22 | @mathias-arm |  ✅  / ?  |
 
-## `lpc11u35_archble_if`
+## `lpc11u35_lpc4088qsb_if`
 
 |  Compiler    |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
 |:------------:|------------|------------|--------------|:------------:|--------------
-| `gcc_arm` 9  |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / 🟧 / ✅  | (*)
-| `gcc_arm` 10 |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / 🟧 / ✅  | (*)
-| `armclang`   |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / ❌ / 🟧  | (**)
-| `armcc`      |   alpha5   | 2021/06/01 | @mathias-arm | ✅ / 🟧 / 🟧  | (***)
-
-- (*): MSD fails with `.bin` file but works with `.hex` file.
-- (**): MSD KO. Reset through UART KO.
-- (***): MSD Flashing KO. Reset through UART KO.
+| `gcc_arm` 9  |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / ✅ / ✅  |
+| `gcc_arm` 10 |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / ✅ / ✅  |
+| `armclang`   |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / ❌ / ✅  | MSD KO
+| `armcc`      |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / ✅ / ✅  |
 
 # `lpc55s69`
 
@@ -100,10 +87,10 @@ In the `.zip` files the binaries built with the following compiler versions:
 
 |  Compiler    |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
 |:------------:|------------|------------|--------------|:------------:|--------------
-| `gcc_arm` 9  |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
-| `gcc_arm` 10 |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
-| `armclang`   |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / ❌ / ✅  |
-| `armcc`      |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
+| `gcc_arm` 9  |   alpha8   | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
+| `gcc_arm` 10 |   alpha8   | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
+| `armclang`   |   alpha8   | 2021/09/17 | @mathias-arm | ✅ / ❌ / ✅  | MSD KO
+| `armcc`      |   alpha8   | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
 
 # `max32625`
 
@@ -111,12 +98,10 @@ In the `.zip` files the binaries built with the following compiler versions:
 
 |  Compiler    |  Version   |   Date     | Reporter     | HID | MSD | UART | Notes
 |:------------:|------------|------------|--------------|:---:|:---:|:----:|--------------
-| `gcc_arm` 9  |   alpha5   | 2021/06/01 | @mathias-arm |  ✅  | ✅  |  ✅  |
-| `gcc_arm` 10 |   alpha5   | 2021/06/01 | @mathias-arm |  ✅  | ✅  |  ✅  |
-| `armclang`   |   alpha4   | 2021/05/19 | @mathias-arm |  ❌  | ❌  |  ❌  | (*)
-| `armcc`      |   alpha5   | 2021/06/01 | @mathias-arm |  ✅  | ✅  |  ❌  |
-
-- (*) Flashing failed "In application programming aborted due to an out of bounds address."
+| `gcc_arm` 9  |   alpha8   | 2021/09/17 | @mathias-arm |  ✅  | ✅  |  ✅  |
+| `gcc_arm` 10 |   alpha8   | 2021/09/17 | @mathias-arm |  ✅  | ✅  |  ✅  |
+| `armclang`   |   alpha8   | 2021/09/17 | @mathias-arm |  ✅  | ❌  |  ❌  | MSD KO, UART Corrupted
+| `armcc`      |   alpha8   | 2021/09/17 | @mathias-arm |  ✅  | ✅  |  ❌  | UART KO
 
 # `sam3u2c`
 
@@ -124,8 +109,18 @@ In the `.zip` files the binaries built with the following compiler versions:
 
 |  Compiler    |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
 |:------------:|------------|------------|--------------|:------------:|--------------
-| `gcc_arm` 9  |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
-| `gcc_arm` 10 |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
-| `armclang`   |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / ❌ / 🟧  | MSD KO, Reset over UART KO
-| `armcc`      |   alpha7+  | 2021/09/17 | @mathias-arm | ✅ / 🟧 / 🟧  | Flash MSD KO, Reset over UART KO
+| `gcc_arm` 9  |   alpha8   | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
+| `gcc_arm` 10 |   alpha8   | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
+| `armclang`   |   alpha8   | 2021/09/17 | @mathias-arm | ✅ / ❌ / 🟧  | MSD KO, Reset over UART KO
+| `armcc`      |   alpha8   | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
 
+# `stm32f103cb`
+
+## `stm32f103cb_if`
+
+|   Compiler   |  Version   |   Date     | Reporter     | HID/UART | Notes
+|:------------:|------------|------------|--------------|:--------:|--------------
+| `gcc_arm`  9 |   alpha8   | 2021/09/17 | @mathias-arm |  ✅ / ✅  |
+| `gcc_arm` 10 |   alpha8   | 2021/09/17 | @mathias-arm |  ✅ / ✅  |
+| `armclang`   |   alpha8   | 2021/09/17 | @mathias-arm |  ✅ / ✅  |
+| `armcc`      |   alpha8   | 2021/09/17 | @mathias-arm |  ✅ / ✅  |
