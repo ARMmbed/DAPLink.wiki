@@ -79,7 +79,7 @@ Tested with `lpc55s69_if`
 
 |  Compiler  |  Version   |   Date     | Reporter     | HID/UART | Notes
 |:----------:|------------|------------|--------------|:--------:|--------------
-| `gcc_arm`  |   alpha3   | 2021/04/22 | @mathias-arm |  ✅  / ?  |
+| `gcc_arm`  |   alpha8   | 2021/09/24 | @mathias-arm |  ✅  / ?  |
 
 # `lpc4322`
 
