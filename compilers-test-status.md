@@ -1,7 +1,7 @@
 # Builds
 
 You can download the latest build to test on currently supported targets:
-
+- alpha9 [ba9078b7] (2021-10-15): [firmware-0256-ba9078b7.zip](https://gist.github.com/mathias-arm/a5cd6bc2678cf2d19c2fe616bf70a09a/raw/2689535f119563c9ccd6fdc950694b689df09467/firmware-0256-ba9078b7.zip) / [bootloaders-0256-ba9078b7.zip](https://gist.github.com/mathias-arm/a5cd6bc2678cf2d19c2fe616bf70a09a/raw/2689535f119563c9ccd6fdc950694b689df09467/bootloaders-0256-ba9078b7.zip)
 - alpha8 [fb4b2292] (2021-09-19): [firmware-0256-fb4b2292.zip](https://gist.github.com/mathias-arm/1dee34aef676b2c763defeee3e05c414/raw/8962d23f54afda965032dd39b2ed930adcae87c5/firmware-0256-fb4b2292.zip) / [bootloaders-0256-fb4b2292.zip](https://gist.github.com/mathias-arm/1dee34aef676b2c763defeee3e05c414/raw/8962d23f54afda965032dd39b2ed930adcae87c5/bootloaders-0256-fb4b2292.zip)
 - alpha7 [fd42dbdd] (2021-08-11): [firmware-0256-fd42dbdd.zip](https://gist.github.com/mathias-arm/77b5dcd06401c30684159c331104f5a1/raw/300425354dcaae6f388610ed1a815caa35b1b082/firmware-0256-fd42dbdd.zip) / [bootloaders-0256-fd42dbdd.zip](https://gist.github.com/mathias-arm/77b5dcd06401c30684159c331104f5a1/raw/300425354dcaae6f388610ed1a815caa35b1b082/bootloaders-0256-fd42dbdd.zip)
 - alpha6 [04cfdbea] (2021-08-11): [firmware-0256-04cfdbea.zip](https://gist.github.com/mathias-arm/8970bc27d52b446748b1fefdde1e2b1e/raw/0e474c7a0895a9714a2d4137da767d082c483f78/firmware-0256-04cfdbea.zip) / [bootloaders-0256-04cfdbea.zip](https://gist.github.com/mathias-arm/8970bc27d52b446748b1fefdde1e2b1e/raw/0e474c7a0895a9714a2d4137da767d082c483f78/bootloaders-0256-04cfdbea.zip)
