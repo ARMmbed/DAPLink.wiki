@@ -25,34 +25,31 @@ In the `.zip` files the binaries built with the following compiler versions:
 
 Tested with `k20dx_frdmk66f_if`
 
-|  Compiler    |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
-|:------------:|------------|------------|--------------|:------------:|--------------
-| `gcc_arm` 9  |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / ✅ / ✅  | 
-| `gcc_arm` 10 |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / ✅ / ✅  |
-| `armclang`   |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / ❌ / 🟧  | MSD KO, Reset over UART KO
-| `armcc`      |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / ✅ / ✅  |
+|  Compiler    | Version |   Date     | ROG | Notes
+|:------------:|---------|------------|:---:|--------------
+| `gcc_arm` 10 |  alpha9 | 2021/10/15 | ✅  | Minor negative test failed (quick)
+| `armclang`   |  alpha9 | 2021/10/15 | ✅  | Minor negative test failed (quick)
+| `armcc`      |  alpha9 | 2021/10/15 | ✅  | Minor negative test failed (quick)
 
 # `kl26z`
 
 Tested with `kl26z_microbit_if`
 
-|  Compiler    |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
-|:------------:|------------|------------|--------------|:------------:|--------------
-| `gcc_arm` 9  |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / 🟧 / ✅  | MSD Flash fails
-| `gcc_arm` 10 |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / 🟧 / ✅  | MSD Flash fails
-| `armclang`   |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / ❌ / 🟧  | MSD KO, Reset over UART KO
-| `armcc`      |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / 🟧 / ✅  | MSD Flash fails
+|  Compiler    | Version |   Date     | ROG | Notes
+|:------------:|---------|------------|:---:|--------------
+| `gcc_arm` 10 |  alpha9 | 2021/10/15 | ✅  | All boards passed (quick)
+| `armclang`   |  alpha9 | 2021/10/15 | ✅  | All boards passed (quick)
+| `armcc`      |  alpha9 | 2021/10/15 | ✅  | All boards passed (quick)
 
 # `kl27z`
 
 Tested with `kl27z_microbit_if`
 
-|  Compiler    |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
-|:------------:|------------|------------|--------------|:------------:|--------------
-| `gcc_arm` 9  |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / ✅ / ✅  |
-| `gcc_arm` 10 |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / ✅ / ✅  |
-| `armclang`   |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / ❌ / 🟧  | MSD KO, Reset over UART KO
-| `armcc`      |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / ✅ / ✅  |
+|  Compiler    | Version |   Date     | ROG | Notes
+|:------------:|---------|------------|:---:|--------------
+| `gcc_arm` 10 |  alpha9 | 2021/10/15 | ✅  | All boards passed (quick)
+| `armclang`   |  alpha9 | 2021/10/15 | ✅  | All boards passed (quick)
+| `armcc`      |  alpha9 | 2021/10/15 | ✅  | All boards passed (quick)
 
 # `lpc11u35`
 
@@ -85,12 +82,11 @@ Tested with `lpc55s69_if`
 
 Tested with `lpc4322_lpc55s69xpresso_if`
 
-|  Compiler    |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
-|:------------:|------------|------------|--------------|:------------:|--------------
-| `gcc_arm` 9  |   alpha8   | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
-| `gcc_arm` 10 |   alpha8   | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
-| `armclang`   |   alpha8   | 2021/09/17 | @mathias-arm | ✅ / ❌ / ✅  | MSD KO
-| `armcc`      |   alpha8   | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
+|  Compiler    | Version |   Date     | ROG | Notes
+|:------------:|---------|------------|:---:|--------------
+| `gcc_arm` 10 |  alpha9 | 2021/10/15 | ✅  | All boards passed (quick)
+| `armclang`   |  alpha9 | 2021/10/15 | ✅  | UART speed tests failed (quick)
+| `armcc`      |  alpha9 | 2021/10/15 | ✅  | All boards passed (quick)
 
 # `max32625`
 
@@ -107,12 +103,11 @@ Tested with `max32625_max32630fthr_if`
 
 Tested with `sam3u2c_mkit_dk_dongle_nrf5x`
 
-|  Compiler    |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
-|:------------:|------------|------------|--------------|:------------:|--------------
-| `gcc_arm` 9  |   alpha8   | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
-| `gcc_arm` 10 |   alpha8   | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
-| `armclang`   |   alpha8   | 2021/09/17 | @mathias-arm | ✅ / ❌ / 🟧  | MSD KO, Reset over UART KO
-| `armcc`      |   alpha8   | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
+|  Compiler    | Version |   Date     | ROG | Notes
+|:------------:|---------|------------|:---:|--------------
+| `gcc_arm` 10 |  alpha9 | 2021/10/15 | ✅  | All boards passed (quick)
+| `armclang`   |  alpha9 | 2021/10/15 | ✅  | All boards passed (quick)
+| `armcc`      |  alpha9 | 2021/10/15 | ✅  | All boards passed (quick)
 
 # `stm32f103cb`
 
@@ -124,3 +119,6 @@ Tested with `stm32f103cb_if`
 | `gcc_arm` 10 |   alpha8   | 2021/09/17 | @mathias-arm |  ✅ / ✅  |
 | `armclang`   |   alpha8   | 2021/09/17 | @mathias-arm |  ✅ / ✅  |
 | `armcc`      |   alpha8   | 2021/09/17 | @mathias-arm |  ✅ / ✅  |
+
+
+ROG: ❌ / 🟧 / ✅
