@@ -63,20 +63,19 @@ Tested with `lpc11u35_if`
 
 Tested with `lpc11u35_lpc4088qsb_if`
 
-|  Compiler    |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
-|:------------:|------------|------------|--------------|:------------:|--------------
-| `gcc_arm` 9  |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / ✅ / ✅  |
-| `gcc_arm` 10 |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / ✅ / ✅  |
-| `armclang`   |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / ❌ / ✅  | MSD KO
-| `armcc`      |   alpha8   | 2021/09/19 | @mathias-arm | ✅ / ✅ / ✅  |
+|  Compiler    | Version |   Date     | ROG | Notes
+|:------------:|---------|------------|:---:|--------------
+| `gcc_arm` 10 |  alpha9 | 2021/10/15 | ✅  | All boards passed (quick)
+| `armclang`   |  alpha9 | 2021/10/15 | ✅  | All boards passed (quick)
+| `armcc`      |  alpha9 | 2021/10/15 | ✅  | All boards passed (quick)
 
 # `lpc55s69`
 
 Tested with `lpc55s69_if`
 
-|  Compiler  |  Version   |   Date     | Reporter     | HID/UART | Notes
-|:----------:|------------|------------|--------------|:--------:|--------------
-| `gcc_arm`  |   alpha8   | 2021/09/24 | @mathias-arm |  ✅  / ?  |
+|  Compiler  |  Version   |   Date     | HID/UART | Notes
+|:----------:|------------|------------|:--------:|--------------
+| `gcc_arm`  |   alpha8   | 2021/09/24 |  ✅  / ? |
 
 # `lpc4322`
 
@@ -92,12 +91,11 @@ Tested with `lpc4322_lpc55s69xpresso_if`
 
 Tested with `max32625_max32630fthr_if`
 
-|  Compiler    |  Version   |   Date     | Reporter     | HID/MSD/UART | Notes
-|:------------:|------------|------------|--------------|:------------:|--------------
-| `gcc_arm` 9  |   alpha8   | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
-| `gcc_arm` 10 |   alpha8   | 2021/09/17 | @mathias-arm | ✅ / ✅ / ✅  |
-| `armclang`   |   alpha8   | 2021/09/17 | @mathias-arm | ✅ / ❌ / ❌  | MSD KO, UART Corrupted
-| `armcc`      |   alpha8   | 2021/09/17 | @mathias-arm | ✅ / ✅ / ❌  | UART KO
+|  Compiler    | Version |   Date     | ROG | Notes
+|:------------:|---------|------------|:---:|--------------
+| `gcc_arm` 10 |  alpha9 | 2021/10/15 | ✅  | Minor negative test and UART speed tests failed (quick)
+| `armclang`   |  alpha9 | 2021/10/15 | ❌  | UART Failure (quick)
+| `armcc`      |  alpha9 | 2021/10/15 | ✅  | Minor negative test failed (quick)
 
 # `sam3u2c`
 
@@ -113,12 +111,12 @@ Tested with `sam3u2c_mkit_dk_dongle_nrf5x`
 
 Tested with `stm32f103cb_if`
 
-|   Compiler   |  Version   |   Date     | Reporter     | HID/UART | Notes
-|:------------:|------------|------------|--------------|:--------:|--------------
-| `gcc_arm`  9 |   alpha8   | 2021/09/17 | @mathias-arm |  ✅ / ✅  |
-| `gcc_arm` 10 |   alpha8   | 2021/09/17 | @mathias-arm |  ✅ / ✅  |
-| `armclang`   |   alpha8   | 2021/09/17 | @mathias-arm |  ✅ / ✅  |
-| `armcc`      |   alpha8   | 2021/09/17 | @mathias-arm |  ✅ / ✅  |
+|   Compiler   |  Version   |   Date     | HID/UART | Notes
+|:------------:|------------|------------|:--------:|--------------
+| `gcc_arm`  9 |   alpha8   | 2021/09/17 |  ✅ / ✅  |
+| `gcc_arm` 10 |   alpha8   | 2021/09/17 |  ✅ / ✅  |
+| `armclang`   |   alpha8   | 2021/09/17 |  ✅ / ✅  |
+| `armcc`      |   alpha8   | 2021/09/17 |  ✅ / ✅  |
 
 
 ROG: ❌ / 🟧 / ✅
