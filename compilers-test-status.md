@@ -87,13 +87,13 @@ Tested with `max32625_max32630fthr_if`
 
 # `sam3u2c`
 
-Tested with `sam3u2c_mkit_dk_dongle_nrf5x`
+Tested with `sam3u2c_mkit_dk_dongle_nrf5x` (nRF52-DK)
 
-|  Compiler    | Version |   Date     | ROG | Notes
-|:------------:|---------|------------|:---:|--------------
-| `gcc_arm` 10 |  alpha9 | 2021/10/15 | ✅  | All boards passed (quick)
-| `armclang`   |  alpha9 | 2021/10/15 | ✅  | All boards passed (quick)
-| `armcc`      |  alpha9 | 2021/10/15 | ✅  | All boards passed (quick)
+|  Compiler  | Version |   Date     | ROG | Notes
+|:----------:|---------|------------|:---:|--------------
+| `gcc_arm`  |  beta1  | 2021/12/07 | ✅  | All boards passed (quick)
+| `armclang` |  beta1  | 2021/12/07 | ✅  | All boards passed (quick)
+| `armcc`    |  beta1  | 2021/12/07 | ✅  | All boards passed (quick)
 
 # `stm32f103cb`
 
@@ -109,7 +109,7 @@ Tested with `stm32f103cb_if`
 
 ROG: ❌ / 🟧 / ✅
 
-# Alpha Builds
+# Historical Builds
 
 You can download the latest build to test on currently supported targets:
 - alpha9 [ba9078b7] (2021-10-15): [firmware-0256-ba9078b7.zip](https://gist.github.com/mathias-arm/a5cd6bc2678cf2d19c2fe616bf70a09a/raw/2689535f119563c9ccd6fdc950694b689df09467/firmware-0256-ba9078b7.zip) / [bootloaders-0256-ba9078b7.zip](https://gist.github.com/mathias-arm/a5cd6bc2678cf2d19c2fe616bf70a09a/raw/2689535f119563c9ccd6fdc950694b689df09467/bootloaders-0256-ba9078b7.zip)
