@@ -69,11 +69,11 @@ Tested with `lpc55s69_if`
 
 Tested with `lpc4322_lpc55s69xpresso_if`
 
-|  Compiler    | Version |   Date     | ROG | Notes
-|:------------:|---------|------------|:---:|--------------
-| `gcc_arm` 10 |  alpha9 | 2021/10/15 | ✅  | All boards passed (quick)
-| `armclang`   |  alpha9 | 2021/10/15 | ✅  | UART speed tests failed (quick)
-| `armcc`      |  alpha9 | 2021/10/15 | ✅  | All boards passed (quick)
+|  Compiler  | Version |   Date     | ROG | Notes
+|:----------:|:-------:|:----------:|:---:|--------------
+| `gcc_arm`  |  beta1  | 2021/12/07 | ✅  | All boards passed (quick)
+| `armclang` |  beta1  | 2021/12/07 | ❌  | Failure
+| `armcc`    |  beta1  | 2021/12/07 | ❌  | Failure
 
 # `max32625`
 
