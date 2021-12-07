@@ -1,7 +1,7 @@
 # Builds
 
 You can download the latest build to test on currently supported targets:
-- beta1 [] (2021-12-06): [firmware-0257-6ff1ee54.zip](https://gist.github.com/mathias-arm/e0ce77965053d220c68ab03246aa43d9/raw/0042037f605f6ab4203d58684fb45696a0f11134/firmware-0257-6ff1ee54.zip) / [bootloaders-0257-6ff1ee54.zip](https://gist.github.com/mathias-arm/e0ce77965053d220c68ab03246aa43d9/raw/0042037f605f6ab4203d58684fb45696a0f11134/bootloaders-0257-6ff1ee54.zip)
+- beta1 [6ff1ee54] (2021-12-06): [firmware-0257-6ff1ee54.zip](https://gist.github.com/mathias-arm/e0ce77965053d220c68ab03246aa43d9/raw/0042037f605f6ab4203d58684fb45696a0f11134/firmware-0257-6ff1ee54.zip) / [bootloaders-0257-6ff1ee54.zip](https://gist.github.com/mathias-arm/e0ce77965053d220c68ab03246aa43d9/raw/0042037f605f6ab4203d58684fb45696a0f11134/bootloaders-0257-6ff1ee54.zip)
 
 In the `.zip` files the binaries built with the following compiler versions:
 
