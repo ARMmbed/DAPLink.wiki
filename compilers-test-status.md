@@ -13,11 +13,11 @@ In the `.zip` files the binaries built with the following compiler versions:
 
 Tested with `k20dx_frdmk66f_if`
 
-|  Compiler    | Version |   Date     | ROG | Notes
-|:------------:|---------|------------|:---:|--------------
-| `gcc_arm` 10 |  alpha9 | 2021/10/15 | ✅  | Minor negative test failed (quick)
-| `armclang`   |  alpha9 | 2021/10/15 | ✅  | Minor negative test failed (quick)
-| `armcc`      |  alpha9 | 2021/10/15 | ✅  | Minor negative test failed (quick)
+|  Compiler  | Version |   Date     | ROG | Notes
+|:----------:|---------|------------|:---:|--------------
+| `gcc_arm`  |  beta1  | 2021/12/07 | ✅  | Minor negative test failed (quick)
+| `armclang` |  beta1  | 2021/12/07 | ✅  | Minor negative test failed (quick)
+| `armcc`    |  beta1  | 2021/12/07 | ✅  | Minor negative test failed (quick)
 
 # `kl26z`
 
