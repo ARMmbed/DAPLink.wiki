@@ -14,7 +14,7 @@ In the `.zip` files the binaries built with the following compiler versions:
 Tested with `k20dx_frdmk66f_if`
 
 |  Compiler  | Version |   Date     | ROG | Notes
-|:----------:|---------|------------|:---:|--------------
+|:----------:|:-------:|:----------:|:---:|--------------
 | `gcc_arm`  |  beta1  | 2021/12/07 | ✅  | Minor negative test failed (quick)
 | `armclang` |  beta1  | 2021/12/07 | ✅  | Minor negative test failed (quick)
 | `armcc`    |  beta1  | 2021/12/07 | ✅  | Minor negative test failed (quick)
@@ -23,21 +23,21 @@ Tested with `k20dx_frdmk66f_if`
 
 Tested with `kl26z_microbit_if`
 
-|  Compiler    | Version |   Date     | ROG | Notes
-|:------------:|---------|------------|:---:|--------------
-| `gcc_arm` 10 |  alpha9 | 2021/10/15 | ✅  | All boards passed (quick)
-| `armclang`   |  alpha9 | 2021/10/15 | ✅  | All boards passed (quick)
-| `armcc`      |  alpha9 | 2021/10/15 | ✅  | All boards passed (quick)
+|  Compiler  | Version |   Date     | ROG | Notes
+|:----------:|:-------:|:----------:|:---:|--------------
+| `gcc_arm`  |  beta1  | 2021/12/07 | ✅  | All boards passed (quick)
+| `armclang` |  beta1  | 2021/12/07 | ✅  | All boards passed (quick)
+| `armcc`    |  beta1  | 2021/12/07 | ✅  | All boards passed (quick)
 
 # `kl27z`
 
 Tested with `kl27z_microbit_if`
 
-|  Compiler    | Version |   Date     | ROG | Notes
-|:------------:|---------|------------|:---:|--------------
-| `gcc_arm` 10 |  alpha9 | 2021/10/15 | ✅  | All boards passed (quick)
-| `armclang`   |  alpha9 | 2021/10/15 | ✅  | All boards passed (quick)
-| `armcc`      |  alpha9 | 2021/10/15 | ✅  | All boards passed (quick)
+|  Compiler  | Version |   Date     | ROG | Notes
+|:----------:|:-------:|:----------:|:---:|--------------
+| `gcc_arm`  |  beta1  | 2021/12/07 | ✅  | All boards passed (quick)
+| `armclang` |  beta1  | 2021/12/07 | ✅  | All boards passed (quick)
+| `armcc`    |  beta1  | 2021/12/07 | ✅  | All boards passed (quick)
 
 # `lpc11u35`
 
