@@ -43,19 +43,19 @@ Tested with `kl27z_microbit_if`
 
 Tested with `lpc11u35_if`
 
-|  Compiler  |  Version   |   Date     | Reporter     | HID/UART | Notes
-|:----------:|------------|------------|--------------|:--------:|--------------
-| `gcc_arm`  |   alpha3   | 2021/04/22 | @mathias-arm |  ✅  / ?  |
-| `armclang` |   alpha3   | 2021/04/22 | @mathias-arm |  ✅  / ?  |
-| `armcc`    |   alpha3   | 2021/04/22 | @mathias-arm |  ✅  / ?  |
+|  Compiler  |  Version   |   Date     | HID/UART | Notes
+|:----------:|------------|------------|:--------:|--------------
+| `gcc_arm`  |   alpha3   | 2021/04/22 |  ✅  / ?  |
+| `armclang` |   alpha3   | 2021/04/22 |  ✅  / ?  |
+| `armcc`    |   alpha3   | 2021/04/22 |  ✅  / ?  |
 
 Tested with `lpc11u35_lpc4088qsb_if`
 
-|  Compiler    | Version |   Date     | ROG | Notes
-|:------------:|---------|------------|:---:|--------------
-| `gcc_arm` 10 |  alpha9 | 2021/10/15 | ✅  | All boards passed (quick)
-| `armclang`   |  alpha9 | 2021/10/15 | ✅  | All boards passed (quick)
-| `armcc`      |  alpha9 | 2021/10/15 | ✅  | All boards passed (quick)
+|  Compiler  | Version |   Date     | ROG | Notes
+|:----------:|:-------:|:----------:|:---:|--------------
+| `gcc_arm`  |  beta1  | 2021/12/07 | ✅  | All boards passed (quick)
+| `armclang` |  beta1  | 2021/12/07 | ✅  | All boards passed (quick)
+| `armcc`    |  beta1  | 2021/12/07 | ✅  | All boards passed (quick)
 
 # `lpc55s69`
 
