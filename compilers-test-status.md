@@ -41,14 +41,6 @@ Tested with `kl27z_microbit_if`
 
 # `lpc11u35`
 
-Tested with `lpc11u35_if`
-
-|  Compiler  |  Version   |   Date     | HID/UART | Notes
-|:----------:|------------|------------|:--------:|--------------
-| `gcc_arm`  |   alpha3   | 2021/04/22 |  ✅  / ?  |
-| `armclang` |   alpha3   | 2021/04/22 |  ✅  / ?  |
-| `armcc`    |   alpha3   | 2021/04/22 |  ✅  / ?  |
-
 Tested with `lpc11u35_lpc4088qsb_if`
 
 |  Compiler  | Version |   Date     | ROG | Notes
@@ -79,11 +71,11 @@ Tested with `lpc4322_lpc55s69xpresso_if`
 
 Tested with `max32625_max32630fthr_if`
 
-|  Compiler    | Version |   Date     | ROG | Notes
-|:------------:|---------|------------|:---:|--------------
-| `gcc_arm` 10 |  alpha9 | 2021/10/15 | ✅  | Minor negative test and UART speed tests failed (quick)
-| `armclang`   |  alpha9 | 2021/10/15 | ❌  | UART Failure (quick)
-| `armcc`      |  alpha9 | 2021/10/15 | ✅  | Minor negative test failed (quick)
+|  Compiler  | Version |   Date     | ROG | Notes
+|:----------:|---------|------------|:---:|--------------
+| `gcc_arm`  |  beta1  | 2021/12/08 | 🟧  | Minor negative test and UART speed tests failed (quick)
+| `armclang` |  beta1  | 2021/12/08 | ❌  | UART Failure (quick)
+| `armcc`    |  beta1  | 2021/12/08 | ✅  | Minor negative test failed (quick)
 
 # `sam3u2c`
 
@@ -96,15 +88,6 @@ Tested with `sam3u2c_mkit_dk_dongle_nrf5x` (nRF52-DK)
 | `armcc`    |  beta1  | 2021/12/07 | ✅  | All boards passed (quick)
 
 # `stm32f103cb`
-
-Tested with `stm32f103cb_if`
-
-|   Compiler   |  Version   |   Date     | HID/UART | Notes
-|:------------:|------------|------------|:--------:|--------------
-| `gcc_arm`  9 |   alpha8   | 2021/09/17 |  ✅ / ✅  |
-| `gcc_arm` 10 |   alpha8   | 2021/09/17 |  ✅ / ✅  |
-| `armclang`   |   alpha8   | 2021/09/17 |  ✅ / ✅  |
-| `armcc`      |   alpha8   | 2021/09/17 |  ✅ / ✅  |
 
 Tested with `stm32f103xb_stm32f207zg_if`
 
