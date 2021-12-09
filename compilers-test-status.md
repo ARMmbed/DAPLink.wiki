@@ -112,6 +112,7 @@ Tested with `stm32f103xb_stm32f207zg_if`
 |:----------:|:-------:|:----------:|:---:|--------------
 | `gcc_arm`  |  beta1  | 2021/12/07 | ✅  | All boards passed (quick)
 | `armclang` |  beta1  | 2021/12/07 | ✅  | All boards passed (quick)
+| `armcc`.   |  beta1  | 2021/12/08 | ✅  | All boards passed (quick)
 
 
 ROG: ❌ / 🟧 / ✅
