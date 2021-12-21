@@ -64,9 +64,9 @@ Tested with `lpc4322_lpc55s69xpresso_if`
 
 |  Compiler  | Version |   Date     | ROG | Notes
 |:----------:|:-------:|:----------:|:---:|--------------
-| `gcc_arm`  |  beta1  | 2021/12/07 | ✅  | All boards passed (quick)
-| `armclang` |  beta1  | 2021/12/07 | ❌  | Failure
-| `armcc`    |  beta1  | 2021/12/07 | ❌  | Failure
+| `gcc_arm`  |  beta2  | 2021/12/21 | ✅  | All boards passed (quick)
+| `armclang` |  beta2  | 2021/12/21 | ❌  | UART Failure (quick)
+| `armcc`    |  beta2  | 2021/12/21 | ✅  | All boards passed (quick)
 
 # `max32625`
 
