@@ -16,9 +16,9 @@ Tested with `k20dx_frdmk66f_if`
 
 |  Compiler  | Version |   Date     | ROG | Notes
 |:----------:|:-------:|:----------:|:---:|--------------
-| `gcc_arm`  |  beta1  | 2021/12/07 | ✅  | Minor negative test failed (quick)
-| `armclang` |  beta1  | 2021/12/07 | ✅  | Minor negative test failed (quick)
-| `armcc`    |  beta1  | 2021/12/07 | ✅  | Minor negative test failed (quick)
+| `gcc_arm`  |  beta2  | 2021/12/21 | ✅  | Minor negative test failed (quick)
+| `armclang` |  beta2  | 2021/12/21 | ✅  | Minor negative test failed (quick)
+| `armcc`    |  beta2  | 2021/12/21 | ✅  | Minor negative test failed (quick)
 
 # `kl26z`
 
@@ -84,9 +84,9 @@ Tested with `sam3u2c_mkit_dk_dongle_nrf5x` (nRF52-DK)
 
 |  Compiler  | Version |   Date     | ROG | Notes
 |:----------:|---------|------------|:---:|--------------
-| `gcc_arm`  |  beta1  | 2021/12/07 | ✅  | All boards passed (quick)
-| `armclang` |  beta1  | 2021/12/07 | ✅  | All boards passed (quick)
-| `armcc`    |  beta1  | 2021/12/07 | ✅  | All boards passed (quick)
+| `gcc_arm`  |  beta2  | 2021/12/21 | ✅  | All boards passed (quick)
+| `armclang` |  beta2  | 2021/12/21 | ✅  | All boards passed (quick)
+| `armcc`    |  beta2  | 2021/12/21 | ✅  | All boards passed (quick)
 
 # `stm32f103cb`
 
@@ -94,9 +94,9 @@ Tested with `stm32f103xb_stm32f207zg_if`
 
 |  Compiler  | Version |   Date     | ROG | Notes
 |:----------:|:-------:|:----------:|:---:|--------------
-| `gcc_arm`  |  beta1  | 2021/12/07 | ✅  | All boards passed (quick)
-| `armclang` |  beta1  | 2021/12/07 | ✅  | All boards passed (quick)
-| `armcc`.   |  beta1  | 2021/12/08 | ✅  | All boards passed (quick)
+| `gcc_arm`  |  beta2  | 2021/12/22 | ✅  | All boards passed (quick)
+| `armclang` |  beta2  | 2021/12/22 | ✅  | All boards passed (quick)
+| `armcc`    |  beta2  | 2021/12/22 | ✅  | All boards passed (quick)
 
 
 ROG: ❌ / 🟧 / ✅
