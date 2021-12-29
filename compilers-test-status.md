@@ -16,9 +16,9 @@ Tested with `k20dx_frdmk66f_if`
 
 |  Compiler  | Version |   Date     | ROG | Notes
 |:----------:|:-------:|:----------:|:---:|--------------
-| `gcc_arm`  |  beta2  | 2021/12/21 | ✅  | Minor negative test failed (quick)
-| `armclang` |  beta2  | 2021/12/21 | ✅  | Minor negative test failed (quick)
-| `armcc`    |  beta2  | 2021/12/21 | ✅  | Minor negative test failed (quick)
+| `gcc_arm`  |  beta2  | 2021/12/21 | ✅  | All boards passed (quick)
+| `armclang` |  beta2  | 2021/12/21 | ✅  | All boards passed (quick)
+| `armcc`    |  beta2  | 2021/12/21 | ✅  | All boards passed (quick)
 
 # `kl26z`
 
@@ -74,9 +74,9 @@ Tested with `max32625_max32630fthr_if`
 
 |  Compiler  | Version |   Date     | ROG | Notes
 |:----------:|---------|------------|:---:|--------------
-| `gcc_arm`  |  beta1  | 2021/12/08 | 🟧  | Minor negative test and UART speed tests failed (quick)
-| `armclang` |  beta1  | 2021/12/08 | ❌  | UART Failure (quick)
-| `armcc`    |  beta1  | 2021/12/08 | ✅  | Minor negative test failed (quick)
+| `gcc_arm`  |  beta2  | 2021/12/28 | ✅  | All boards passed (quick)
+| `armclang` |  beta2  | 2021/12/28 | ❌  | UART Failure (quick)
+| `armcc`    |  beta2  | 2021/12/28 | ✅  | All boards passed (quick)
 
 # `sam3u2c`
 
