@@ -17,9 +17,9 @@ Tested with `k20dx_frdmk66f_if`
 
 |  Compiler  | Version |   Date     | ROG | Notes
 |:----------:|:-------:|:----------:|:---:|--------------
-| `gcc_arm`  |  beta2  | 2021/12/21 | ✅  | All boards passed (quick)
-| `armclang` |  beta2  | 2021/12/21 | ✅  | All boards passed (quick)
-| `armcc`    |  beta2  | 2021/12/21 | ✅  | All boards passed (quick)
+| `gcc_arm`  |  beta3  | 2022/01/03 | ✅  | All boards passed (quick)
+| `armclang` |  beta3  | 2022/01/03 | ✅  | All boards passed (quick)
+| `armcc`    |  beta3  | 2022/01/03 | ✅  | All boards passed (quick)
 
 # `kl26z`
 
@@ -27,9 +27,9 @@ Tested with `kl26z_microbit_if`
 
 |  Compiler  | Version |   Date     | ROG | Notes
 |:----------:|:-------:|:----------:|:---:|--------------
-| `gcc_arm`  |  beta2  | 2021/12/21 | ✅  | All boards passed (quick)
-| `armclang` |  beta2  | 2021/12/21 | ✅  | All boards passed (quick)
-| `armcc`    |  beta2  | 2021/12/21 | ✅  | All boards passed (quick)
+| `gcc_arm`  |  beta3  | 2022/01/02 | ✅  | All boards passed (quick)
+| `armclang` |  beta3  | 2022/01/02 | ✅  | All boards passed (quick)
+| `armcc`    |  beta3  | 2022/01/02 | ✅  | All boards passed (quick)
 
 # `kl27z`
 
@@ -37,9 +37,9 @@ Tested with `kl27z_microbit_if`
 
 |  Compiler  | Version |   Date     | ROG | Notes
 |:----------:|:-------:|:----------:|:---:|--------------
-| `gcc_arm`  |  beta2  | 2021/12/21 | ✅  | All boards passed (quick)
-| `armclang` |  beta2  | 2021/12/21 | ✅  | All boards passed (quick)
-| `armcc`    |  beta2  | 2021/12/21 | ✅  | All boards passed (quick)
+| `gcc_arm`  |  beta3  | 2022/01/02 | ✅  | All boards passed (quick)
+| `armclang` |  beta3  | 2022/01/02 | ✅  | All boards passed (quick)
+| `armcc`    |  beta3  | 2022/01/02 | ✅  | All boards passed (quick)
 
 # `lpc11u35`
 
@@ -47,9 +47,9 @@ Tested with `lpc11u35_lpc4088qsb_if`
 
 |  Compiler  | Version |   Date     | ROG | Notes
 |:----------:|:-------:|:----------:|:---:|--------------
-| `gcc_arm`  |  beta1  | 2021/12/07 | ✅  | All boards passed (quick)
-| `armclang` |  beta1  | 2021/12/07 | ✅  | All boards passed (quick)
-| `armcc`    |  beta1  | 2021/12/07 | ✅  | All boards passed (quick)
+| `gcc_arm`  |  beta3  | 2022/01/03 | ✅  | All boards passed (quick)
+| `armclang` |  beta3  | 2022/01/03 | ✅  | All boards passed (quick)
+| `armcc`    |  beta3  | 2022/01/03 | ✅  | All boards passed (quick)
 
 # `lpc55s69`
 
@@ -85,9 +85,9 @@ Tested with `sam3u2c_mkit_dk_dongle_nrf5x` (nRF52-DK)
 
 |  Compiler  | Version |   Date     | ROG | Notes
 |:----------:|---------|------------|:---:|--------------
-| `gcc_arm`  |  beta2  | 2021/12/21 | ✅  | All boards passed (quick)
-| `armclang` |  beta2  | 2021/12/21 | ✅  | All boards passed (quick)
-| `armcc`    |  beta2  | 2021/12/21 | ✅  | All boards passed (quick)
+| `gcc_arm`  |  beta3  | 2022/01/02 | ✅  | All boards passed (quick)
+| `armclang` |  beta3  | 2022/01/02 | ✅  | All boards passed (quick)
+| `armcc`    |  beta3  | 2022/01/02 | ✅  | All boards passed (quick)
 
 # `stm32f103cb`
 
