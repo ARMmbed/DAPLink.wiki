@@ -55,9 +55,9 @@ Tested with `lpc11u35_lpc4088qsb_if`
 
 Tested with `lpc55s69_if`
 
-|  Compiler  |  Version   |   Date     | HID/UART | Notes
-|:----------:|------------|------------|:--------:|--------------
-| `gcc_arm`  |   alpha8   | 2021/09/24 |  ✅  / ? |
+|  Compiler  | Version |   Date     | HID/UART | Notes
+|:----------:|---------|------------|:--------:|--------------
+| `gcc_arm`  |  beta3  | 2022/01/03 | ✅  /  ✅ |
 
 # `lpc4322`
 
@@ -65,9 +65,9 @@ Tested with `lpc4322_lpc55s69xpresso_if`
 
 |  Compiler  | Version |   Date     | ROG | Notes
 |:----------:|:-------:|:----------:|:---:|--------------
-| `gcc_arm`  |  beta2  | 2021/12/21 | ✅  | All boards passed (quick)
-| `armclang` |  beta2  | 2021/12/21 | ❌  | UART Failure (quick)
-| `armcc`    |  beta2  | 2021/12/21 | ✅  | All boards passed (quick)
+| `gcc_arm`  |  beta3  | 2022/01/03 | ✅  | All boards passed (quick)
+| `armclang` |  beta3  | 2022/01/03 | 🟧  | 1 UART test Failed (quick)
+| `armcc`    |  beta3  | 2022/01/03 | ✅  | All boards passed (quick)
 
 # `max32625`
 
@@ -75,9 +75,9 @@ Tested with `max32625_max32630fthr_if`
 
 |  Compiler  | Version |   Date     | ROG | Notes
 |:----------:|---------|------------|:---:|--------------
-| `gcc_arm`  |  beta2  | 2021/12/28 | ✅  | All boards passed (quick)
-| `armclang` |  beta2  | 2021/12/28 | ❌  | UART Failure (quick)
-| `armcc`    |  beta2  | 2021/12/28 | ✅  | All boards passed (quick)
+| `gcc_arm`  |  beta3  | 2022/01/03 | ✅  | All boards passed (quick)
+| `armclang` |  beta3  | 2022/01/03 | ❌  | UART Failure (quick)
+| `armcc`    |  beta3  | 2022/01/03 | ✅  | All boards passed (quick)
 
 # `sam3u2c`
 
