@@ -92,7 +92,7 @@ Tested with `nrf52820_microbit_if`
 
 # `sam3u2c`
 
-Tested with `sam3u2c_mkit_dk_dongle_nrf5x` (nRF52-DK)
+Tested with `sam3u2c_mkit_dk_dongle_nrf5x` (nRF52840-DK)
 
 |  Compiler  | Version |   Date     | ROG | Notes
 |:----------:|---------|------------|:---:|--------------
