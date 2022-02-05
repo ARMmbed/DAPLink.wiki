@@ -25,9 +25,9 @@ Tested with `kl26z_microbit_if`
 
 |  Compiler  | Version |   Date     | ROG | Notes
 |:----------:|:-------:|:----------:|:---:|--------------
-| `armcc`    |  beta5  | 2022/01/24 | ✅  | All boards passed (quick)
-| `armclang` |  beta5  | 2022/01/24 | ✅  | All boards passed (quick)
-| `gcc_arm`  |  beta5  | 2022/01/24 | ✅  | All boards passed (quick)
+| `armcc`    |   rc1   | 2022/02/04 | ✅  | All boards passed (quick)
+| `armclang` |   rc1   | 2022/02/04 | ✅  | All boards passed (quick)
+| `gcc_arm`  |   rc1   | 2022/02/04 | ✅  | All boards passed (quick)
 
 # `kl27z`
 
@@ -35,9 +35,9 @@ Tested with `kl27z_microbit_if`
 
 |  Compiler  | Version |   Date     | ROG | Notes
 |:----------:|:-------:|:----------:|:---:|--------------
-| `armcc`    |  beta5  | 2022/01/24 | ✅  | All boards passed (quick)
-| `armclang` |  beta5  | 2022/01/24 | ✅  | All boards passed (quick)
-| `gcc_arm`  |  beta5  | 2022/01/24 | ✅  | All boards passed (quick)
+| `armcc`    |   rc1   | 2022/02/04 | ✅  | All boards passed (quick)
+| `armclang` |   rc1   | 2022/02/04 | ✅  | All boards passed (quick)
+| `gcc_arm`  |   rc1   | 2022/02/04 | ✅  | All boards passed (quick)
 
 # `lpc11u35`
 
@@ -83,9 +83,9 @@ Tested with `nrf52820_microbit_if`
 
 |  Compiler  | Version |   Date     | ROG | Notes
 |:----------:|:-------:|:----------:|:---:|--------------
-| `armcc`    |  beta5  | 2022/01/24 | ✅  | All boards passed (quick)
-| `armclang` |  beta5  | 2022/01/24 | ✅  | All boards passed (quick)
-| `gcc_arm`  |  beta5  | 2022/01/24 | ✅  | All boards passed (quick)
+| `armcc`    |   rc1   | 2022/02/04 | ✅  | All boards passed (quick)
+| `armclang` |   rc1   | 2022/02/04 | ✅  | All boards passed (quick)
+| `gcc_arm`  |   rc1   | 2022/02/04 | ✅  | All boards passed (quick)
 
 # `sam3u2c`
 
