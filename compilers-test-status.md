@@ -45,9 +45,9 @@ Tested with `lpc11u35_lpc4088qsb_if`
 
 |  Compiler  | Version |   Date     | ROG | Notes
 |:----------:|:-------:|:----------:|:---:|--------------
-| `armcc`    |  beta5  | 2022/01/24 | ✅  | All boards passed (quick)
-| `armclang` |  beta5  | 2022/01/24 | ✅  | All boards passed (quick)
-| `gcc_arm`  |  beta5  | 2022/01/24 | ✅  | All boards passed (quick)
+| `armcc`    |   rc1   | 2022/02/05 | ✅  | All boards passed (quick)
+| `armclang` |   rc1   | 2022/02/05 | ✅  | All boards passed (quick)
+| `gcc_arm`  |   rc1   | 2022/02/05 | ✅  | All boards passed (quick)
 
 # `lpc55s69`
 
