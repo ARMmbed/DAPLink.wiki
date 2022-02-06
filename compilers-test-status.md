@@ -55,7 +55,7 @@ Tested with `lpc55s69_nrf52840dk_test_if`
 
 |  Compiler  | Version |   Date     | ROG | Notes
 |:----------:|:-------:|:----------:|:---:|--------------
-| `gcc_arm`  |  beta5  | 2022/01/24 | ✅  | All boards passed (quick)
+| `gcc_arm`  |   rc1   | 2022/02/05 | ✅  | All boards passed (quick)
 
 # `lpc4322`
 
