@@ -15,9 +15,9 @@ Tested with `k20dx_frdmk66f_if`
 
 |  Compiler  | Version |   Date     | ROG | Notes
 |:----------:|:-------:|:----------:|:---:|--------------
-| `armcc`    |  beta5  | 2022/01/24 | ✅  | All boards passed (quick)
-| `armclang` |  beta4  | 2022/01/12 | ✅  | All boards passed (quick)
-| `gcc_arm`  |  beta5  | 2022/01/24 | ✅  | All boards passed (quick)
+| `armcc`    |   rc1   | 2022/02/05 | ✅  | All boards passed (quick)
+| `armclang` |   rc1   | 2022/02/05 | ✅  | All boards passed (quick)
+| `gcc_arm`  |   rc1   | 2022/02/05 | ✅  | All boards passed (quick)
 
 # `kl26z`
 
@@ -63,9 +63,9 @@ Tested with `lpc4322_lpc55s69xpresso_if`
 
 |  Compiler  | Version |   Date     | ROG | Notes
 |:----------:|:-------:|:----------:|:---:|--------------
-| `armcc`    |  beta5  | 2022/01/24 | ✅  | All boards passed (quick)
-| `armclang` |  beta5  | 2022/01/24 | 🟧  | 1 UART test Failed (quick)
-| `gcc_arm`  |  beta5  | 2022/01/24 | ✅  | All boards passed (quick)
+| `armcc`    |   rc1   | 2022/02/05 | ✅  | All boards passed (quick)
+| `armclang` |   rc1   | 2022/02/05 | 🟧  | 1 UART test Failed (quick)
+| `gcc_arm`  |   rc1   | 2022/02/05 | ✅  | All boards passed (quick)
 
 # `max32625`
 
@@ -93,9 +93,9 @@ Tested with `sam3u2c_mkit_dk_dongle_nrf5x` (nRF52840-DK)
 
 |  Compiler  | Version |   Date     | ROG | Notes
 |:----------:|---------|------------|:---:|--------------
-| `armcc`    |  beta5  | 2022/01/24 | ✅  | All boards passed (quick)
-| `armclang` |  beta5  | 2022/01/24 | ✅  | All boards passed (quick)
-| `gcc_arm`  |  beta5  | 2022/01/24 | ✅  | All boards passed (quick)
+| `armcc`    |   rc1   | 2022/02/05 | ✅  | All boards passed (quick)
+| `armclang` |   rc1   | 2022/02/05 | ✅  | All boards passed (quick)
+| `gcc_arm`  |   rc1   | 2022/02/05 | ✅  | All boards passed (quick)
 
 # `stm32f103cb`
 
@@ -103,9 +103,9 @@ Tested with `stm32f103xb_stm32f207zg_if`
 
 |  Compiler  | Version |   Date     | ROG | Notes
 |:----------:|:-------:|:----------:|:---:|--------------
-| `gcc_arm`  |  beta5  | 2022/01/24 | ✅  | All boards passed (quick)
+| `gcc_arm`  |   rc1   | 2022/02/05 | ✅  | All boards passed (quick)
 | `armclang` |  beta5  | 2022/01/24 | ❌  | (*)
-| `armcc`    |  beta5  | 2022/01/24 | ✅  | All boards passed (quick)
+| `armcc`    |   rc1   | 2022/02/05 | ✅  | All boards passed (quick)
 
 (*): All boards passed (quick), but interface corrupts bootloader
 
