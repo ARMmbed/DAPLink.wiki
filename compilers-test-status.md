@@ -7,7 +7,7 @@ In the `.zip` files the binaries built with the following compiler versions:
 
 - `armcc`: ARM Compiler 5.06 update 7 (build 960)
 - `armclang`: Arm Compiler for Embedded 6.17
-- `gcc`: gcc version 10.3.1 20210621 (release) (GNU Arm Embedded Toolchain 10.3-2021.07)
+- `gcc_arm`: gcc version 10.3.1 20210621 (release) (GNU Arm Embedded Toolchain 10.3-2021.07)
 
 # `k20dx`
 
@@ -73,8 +73,8 @@ Tested with `max32625_max32630fthr_if`
 
 |  Compiler  | Version |   Date     | ROG | Notes
 |:----------:|---------|------------|:---:|--------------
-| `armclang` |   rc1   | 2022/02/05 | ❌  | UART Failure (quick), interface corrupts bootloader
 | `armcc`    |   rc1   | 2022/02/05 | ✅  | All boards passed (quick)
+| `armclang` |   rc1   | 2022/02/05 | ❌  | UART Failure (quick), interface corrupts bootloader
 | `gcc_arm`  |   rc1   | 2022/02/05 | 🟧  | 1 UART test Failed (quick)
 
 # `nrf52820`
@@ -103,11 +103,10 @@ Tested with `stm32f103xb_stm32f207zg_if`
 
 |  Compiler  | Version |   Date     | ROG | Notes
 |:----------:|:-------:|:----------:|:---:|--------------
-| `armclang` |  beta5  | 2022/01/24 | ❌  | (*)
 | `armcc`    |   rc1   | 2022/02/05 | ✅  | All boards passed (quick)
+| `armclang` |  beta5  | 2022/01/24 | ❌  | All boards passed (quick), but interface corrupts bootloader
 | `gcc_arm`  |   rc1   | 2022/02/05 | ✅  | All boards passed (quick)
 
-(*): All boards passed (quick), but interface corrupts bootloader
 
 ROG: ❌ / 🟧 / ✅
 
