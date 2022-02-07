@@ -73,9 +73,9 @@ Tested with `max32625_max32630fthr_if`
 
 |  Compiler  | Version |   Date     | ROG | Notes
 |:----------:|---------|------------|:---:|--------------
-| `gcc_arm`  |  beta5  | 2022/01/24 | ✅  | All boards passed (quick)
-| `armclang` |  beta4  | 2022/01/12 | ❌  | UART Failure (quick), bl corrupted
-| `armcc`    |  beta5  | 2022/01/24 | ✅  | All boards passed (quick)
+| `armclang` |   rc1   | 2022/02/05 | ❌  | UART Failure (quick), interface corrupts bootloader
+| `armcc`    |   rc1   | 2022/02/05 | ✅  | All boards passed (quick)
+| `gcc_arm`  |   rc1   | 2022/02/05 | 🟧  | 1 UART test Failed (quick)
 
 # `nrf52820`
 
@@ -103,9 +103,9 @@ Tested with `stm32f103xb_stm32f207zg_if`
 
 |  Compiler  | Version |   Date     | ROG | Notes
 |:----------:|:-------:|:----------:|:---:|--------------
-| `gcc_arm`  |   rc1   | 2022/02/05 | ✅  | All boards passed (quick)
 | `armclang` |  beta5  | 2022/01/24 | ❌  | (*)
 | `armcc`    |   rc1   | 2022/02/05 | ✅  | All boards passed (quick)
+| `gcc_arm`  |   rc1   | 2022/02/05 | ✅  | All boards passed (quick)
 
 (*): All boards passed (quick), but interface corrupts bootloader
 
