@@ -1,13 +1,13 @@
 # Builds
 
 You can download the latest build to test on currently supported targets:
-- v0257-rc1 [[c782a5ba](https://github.com/ARMmbed/DAPLink/tree/c782a5ba907377658bc28aa8d132a0fa44543687)] (2022-02-04): [firmware-0257-c782a5ba.zip](https://gist.github.com/mathias-arm/d97847c3181467b16bd2d0124d5de774/raw/4409858b0c143573acab8ee0f4c21cd8e2ab7cf0/firmware-0257-c782a5ba.zip) / [bootloaders-0257-c782a5ba.zip](https://gist.github.com/mathias-arm/d97847c3181467b16bd2d0124d5de774/raw/4409858b0c143573acab8ee0f4c21cd8e2ab7cf0/bootloaders-0257-c782a5ba.zip)
+- v0258-beta3 [[0004198b](https://github.com/ARMmbed/DAPLink/tree/0004198b3ad9b0938a1039e28405b759fea78c11)] (2023-03-25): [firmware-0258-0004198b.zip](https://gist.github.com/mathias-arm/62e0a5e23219589d3ca9589d6b87fc40/raw/07b5f21b7aab11bb67debf3022e761d6610861d8/firmware-0258-0004198b.zip) / [bootloaders-0258-0004198b.zip](https://gist.github.com/mathias-arm/62e0a5e23219589d3ca9589d6b87fc40/raw/07b5f21b7aab11bb67debf3022e761d6610861d8/bootloaders-0258-0004198b.zip)
 
 In the `.zip` files the binaries built with the following compiler versions:
 
 - `armcc`: ARM Compiler 5.06 update 7 (build 960)
-- `armclang`: Arm Compiler for Embedded 6.17
-- `gcc_arm`: gcc version 10.3.1 20210621 (release) (GNU Arm Embedded Toolchain 10.3-2021.07)
+- `armclang`: Arm Compiler for Embedded 6.20
+- `gcc_arm`: gcc version 10.3.1 20210824 (release) (GNU Arm Embedded Toolchain 10.3-2021.10)
 
 # `k20dx`
 
@@ -113,6 +113,7 @@ ROG: ❌ / 🟧 / ✅
 # Historical Builds
 
 You can download the latest build to test on currently supported targets:
+- v0257-rc1 [[c782a5ba](https://github.com/ARMmbed/DAPLink/tree/c782a5ba907377658bc28aa8d132a0fa44543687)] (2022-02-04): [firmware-0257-c782a5ba.zip](https://gist.github.com/mathias-arm/d97847c3181467b16bd2d0124d5de774/raw/4409858b0c143573acab8ee0f4c21cd8e2ab7cf0/firmware-0257-c782a5ba.zip) / [bootloaders-0257-c782a5ba.zip](https://gist.github.com/mathias-arm/d97847c3181467b16bd2d0124d5de774/raw/4409858b0c143573acab8ee0f4c21cd8e2ab7cf0/bootloaders-0257-c782a5ba.zip)
 - v0257-beta5 [[d0bee856](https://github.com/ARMmbed/DAPLink/tree/d0bee856f277b9394e1850d06f05960caa88f3f5)] (2022-01-24): [firmware-0257-d0bee856.zip](https://gist.github.com/mathias-arm/86247f8e4b691fc859146dedc0470dbc/raw/6742b466317ece8c7806198bfb1dc034fbfdb3f2/firmware-0257-d0bee856.zip) / [bootloaders-0257-d0bee856.zip](https://gist.github.com/mathias-arm/86247f8e4b691fc859146dedc0470dbc/raw/6742b466317ece8c7806198bfb1dc034fbfdb3f2/bootloaders-0257-d0bee856.zip)
 - v0257-beta4 [[ebfa1cbe](https://github.com/ARMmbed/DAPLink/tree/ebfa1cbea81f5d7e64d2d59efa9e6227a2317667)] (2022-01-12): [firmware-0257-ebfa1cbe.zip](https://gist.github.com/mathias-arm/1ef948bc62f49304be1cf9b254e96a23/raw/f4d2cd35fdec558d7a386edee622256f9c614417/firmware-0257-ebfa1cbe.zip) / [bootloaders-0257-ebfa1cbe.zip](https://gist.github.com/mathias-arm/1ef948bc62f49304be1cf9b254e96a23/raw/f4d2cd35fdec558d7a386edee622256f9c614417/bootloaders-0257-ebfa1cbe.zip)
 - v0257-beta3 [[172195e7](https://github.com/ARMmbed/DAPLink/tree/172195e78f7eff4aaf811c88315de29ee3d2e33e)] (2022-01-02): [firmware-0257-172195e7.zip](https://gist.github.com/mathias-arm/ce02a51541cdc85ae4de09a12ae10f6e/raw/ce3e9624facebafe4715d104f0f75a90f9c862b7/firmware-0257-172195e7.zip) / [bootloaders-0257-172195e7.zip](https://gist.github.com/mathias-arm/ce02a51541cdc85ae4de09a12ae10f6e/raw/ce3e9624facebafe4715d104f0f75a90f9c862b7/bootloaders-0257-172195e7.zip)
@@ -128,13 +129,3 @@ You can download the latest build to test on currently supported targets:
 - alpha2 [97ed18d6] (2021-04-08): [firmware-0256-97ed18d6.zip](https://gist.github.com/mathias-arm/e3d58bbf965bf429a03ccc57f60e6edc/raw/d82c0ef103a59d8a93fe65e88459fa979e7aa61d/firmware-0256-d5d9be77.zip) / [bootloaders-0256-97ed18d6.zip](https://gist.github.com/mathias-arm/59d6ca24eebf87f6a99ea5d307879edb/raw/eef2358b20cb204e00b64680dc774d5439f161da/bootloaders-0256-97ed18d6.zip)
 - alpha1 [d5d9be77] (2021-02-10): [firmware-0256-d5d9be77.zip](https://gist.github.com/mathias-arm/e3d58bbf965bf429a03ccc57f60e6edc/raw/d82c0ef103a59d8a93fe65e88459fa979e7aa61d/firmware-0256-d5d9be77.zip) / [bootloaders-0256-d5d9be77.zip](https://gist.github.com/mathias-arm/e3d58bbf965bf429a03ccc57f60e6edc/raw/d82c0ef103a59d8a93fe65e88459fa979e7aa61d/bootloaders-0256-d5d9be77.zip)
 - alpha0 [f2b27a63] (2021-02-04): [firmware-0256-f2b27a63.zip](https://gist.github.com/mathias-arm/15490d16d8cd801881838f5a5fbea4b1/raw/515371691a73d7b05d8d251bdb383347c334e34e/firmware-0256-f2b27a63.zip) / [bootloaders-0256-f2b27a63.zip](https://gist.github.com/mathias-arm/15490d16d8cd801881838f5a5fbea4b1/raw/abad457cbe02afed7b0f7bea3347b693d94c31c3/bootloaders-0256-f2b27a63.zip)
-
-In the `.zip` files the binaries built with the following compiler versions:
-
-- `armcc`: ARM Compiler 5.06 update 6 (build 750)
-- `armclang`: ARM Compiler 6.14.1
-- `gcc10`:
-   - alpha8 and later: gcc version 10.3.1 20210621 (release) (GNU Arm Embedded Toolchain 10.3-2021.07)
-   - alpha7 and earlier: gcc version 10.2.1 20201103 (release) (GNU Arm Embedded Toolchain 10-2020-q4-major)
-- `gcc` / `gcc9`: gcc version 9.3.1 20200408 (release) (GNU Arm Embedded Toolchain 9-2020-q2-update)
-
