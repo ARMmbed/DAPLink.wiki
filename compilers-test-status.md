@@ -1,12 +1,12 @@
 # Builds
 
 You can download the latest build to test on currently supported targets:
-- v0258-beta3 [[0004198b](https://github.com/ARMmbed/DAPLink/tree/0004198b3ad9b0938a1039e28405b759fea78c11)] (2023-03-25): [firmware-0258-0004198b.zip](https://gist.github.com/mathias-arm/62e0a5e23219589d3ca9589d6b87fc40/raw/07b5f21b7aab11bb67debf3022e761d6610861d8/firmware-0258-0004198b.zip) / [bootloaders-0258-0004198b.zip](https://gist.github.com/mathias-arm/62e0a5e23219589d3ca9589d6b87fc40/raw/07b5f21b7aab11bb67debf3022e761d6610861d8/bootloaders-0258-0004198b.zip)
+- v0258-beta3 [[0004198b](https://github.com/ARMmbed/DAPLink/tree/0004198b3ad9b0938a1039e28405b759fea78c11)] (2023-03-25): [firmware-0258-0004198b.zip](https://gist.github.com/mathias-arm/62e0a5e23219589d3ca9589d6b87fc40/raw/3ab52e2b588436bc495d7b6406b69feefe06ac65/firmware-0258-0004198b.zip) / [bootloaders-0258-0004198b.zip](https://gist.github.com/mathias-arm/62e0a5e23219589d3ca9589d6b87fc40/raw/3ab52e2b588436bc495d7b6406b69feefe06ac65/bootloaders-0258-0004198b.zip)
 
 In the `.zip` files the binaries built with the following compiler versions:
 
 - `armcc`: ARM Compiler 5.06 update 7 (build 960)
-- `armclang`: Arm Compiler for Embedded 6.20
+- `armclang`: Arm Compiler for Embedded 6.18
 - `gcc_arm`: gcc version 10.3.1 20210824 (release) (GNU Arm Embedded Toolchain 10.3-2021.10)
 
 # `k20dx`
