@@ -6,5 +6,5 @@ See the [pyOCD board ID docs](https://pyocd.io/docs/developer/board_ids.html) fo
 
 | ID | Owner/Organisation | Board | Contact |
 | -- | ------------ | ----- | ------- |
-| D000 | x | y | z |
+| `D000` | x | y | z |
 
