@@ -1,6 +1,6 @@
 This page documents defined board IDs in the DAPLink 0xDxxx scope.
 
-See the [pyOCD board ID docs](https://pyocd.io/docs/developer/board_ids.html) for some background.
+See the [DAPLink board ID docs](https://github.com/ARMmbed/DAPLink/wiki/Board-IDs) and [pyOCD board ID docs](https://pyocd.io/docs/developer/board_ids.html) for some background.
 
 ### Board IDs
 
