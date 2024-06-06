@@ -16,6 +16,7 @@ Board ID definition:
   - There are multiple cases of boards from different vendors being incorrectly allocated in another vendor's namespace, so this cannot solely be relied upon. It's only really useful for grouping of IDs.
 - Reserved values::
   - "C0xx" is reserved for "community" boards, i.e. open source hardware and non-commercial projects.
+  - “D0xx” is reserved for boards that are not also Mbed platforms, mostly DAPLink firmware.
   - "0000" is reserved to mean "no on-board target". That is, the debug probe is standalone must be connected to the target with a cable.
 
 Currently these debug probe firmware support board IDs:
@@ -31,6 +32,8 @@ The [`board_ids.py`](/pyocd/pyOCD/blob/master/pyocd/board/board_ids.py) source f
 You can see the full list of public Mbed platforms at https://os.mbed.com/api/v3/platforms/. The `productcode` key is the board ID. This list only reports boards that are Mbed platforms. Any non-Mbed-enabled boards with an allocated board ID are marked as hidden (because this database is also used to generate the [Mbed platforms](https://os.mbed.com/platforms/) web site), and thus will not be visible through this API. Be aware that the page take a _long_ time to fully load. You may wish to use a tool like `curl` to download the page as JSON instead.
 
 ## Getting a new ID
+
+IDs in the DAPLink `Dxxx` range may be allocated on the [relevant wiki page](https://github.com/ARMmbed/DAPLink/wiki/DAPLink-board-IDs).
 
 To request a new board ID, fill out the form here: https://os.mbed.com/request-board-id
 
