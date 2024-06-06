@@ -7,4 +7,4 @@ See the [DAPLink board ID docs](https://github.com/ARMmbed/DAPLink/wiki/Board-ID
 | ID | Owner/Organisation | Board  | Target MCU | Notes |
 | :--- | :--- | :--- | :--- | :--- |
 | `D000` | Northern Mechatronics Inc. | NM180410 (PCB-2003087-XXX) | Ambiq AMA3B1KK-KBR |  |
-
+| `D001` | Northern Mechatronics Inc. | | |  |
