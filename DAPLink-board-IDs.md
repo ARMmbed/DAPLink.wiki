@@ -10,3 +10,4 @@ You may request a board IDs by opening a PR or a discussion. Please provide as m
 | :--- | :--- | :--- | :--- | :--- |
 | `D000` | Northern Mechatronics Inc. | NM180410 (PCB-2003087-XXX) | Ambiq AMA3B1KK-KBR |  |
 | `D001` | Northern Mechatronics Inc. | | |  |
+| `D002` | NXP| LPC845BREAKOUT | LPC845M301JBD48 |  |
